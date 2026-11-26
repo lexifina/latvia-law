@@ -1,0 +1,40 @@
+{
+ "ieraksta_veids": "Saeimas sēdes balsojums",
+ "saeima": 15,
+ "sesija": "2026.gada rudens sesija",
+ "sede": 9,
+ "datums": "2026-11-26",
+ "ieraksts": {
+  "dkp_id": "fe654b59-656f-4bb1-9489-3492758c7a1a",
+  "lastmodtime": "\"AAAAAAKrCcI=\"",
+  "dk_status": "6",
+  "VOTEISHIDDEN": "0",
+  "VOTEISCANDIDATE": "0",
+  "VOTEWITHSIGNS": "0",
+  "NAME": "Jurģis#Andris#Jānis#Ģirts#Uģis#Linda#Ināra#Agnese#Liene#Dāvis#Evika#Edgars#Ļubova#Aivars#Jūlija#Raivis#Aiva#Ainārs#Luīze#Gita#Rolands#Pēteris#Dagnis#Juris#Jānis#Valdis#Andrejs#Nellija#Ilmārs#Mārtiņš#Leontijs#Ivars#Edvīns#Lauris#Raimonds#Aleksejs#Māris#Karīna#Viktorija#Māris#Andris#Andrejs#Mairita#Regīna#Krista#Aleksejs#Māris#Māris#Aleksandrs#Inna#Baiba#Guntars#Jānis#Valdis#Ramona#Jānis#Inga#Jānis#Atis#Artūrs#Anete#Andris#Ainars#Natālija#Mārtiņš#Mārtiņš#Karina#Jānis#Juris#Dana#Līga#Jekaterina#Andrejs#Selma Teodora#Roberts#Inese#Antoņina#Baiba#Inga#Valters#Jūlija#Edvards#Jevgēnija#Vjačeslavs#Rūdolfs#Jānis#Andrejs#Agnese#Olga#Edmunds#Artūrs#Maija#Eduards#Jana#Andrejs",
+  "SURNAME": "Klotiņš#Sprūds#Vitenbergs#Lapiņš#Mitrevics#Matisone#Mūrniece#Kupača#Apine#Melnalksnis#Siliņa#Dārznieks#Švecova#Kraps#Stepaņenko#Kalējs#Vīksna#Šlesers#Utāne#Plaude#Keišs#Dimants#Straubergs#Viļums#Grasbergs#Kārkliņš#Klementjevs#Kleinberga#Luksts#Brencis#Morozs#Āboliņš#Šnore#Gruntmanis#Vējonis#Ignatjevs#Kučinskis#Miķelsone#Pleškāne#Dadzis#Skride#Judins#Lūse#Ločmele#Burāne#Mackevičs#Trušelis#Ozoliņš#Bartaševičs#Djeri#Braže#Vītols#Urtāns#Kotāns#Petraviča#Džeriņš#Priede#Stērninieks#Švinka#Klēbahs#Biķe#Šuvajevs#Latkovskis#Ābola#Prīsis#Hiršs#Sprūde#Liepiņš#Lazdiņš#Šlesere#Meņģelsone#Ivanova#Jakovļevs#Levrence#Žemaitis#Lībiņa-Egnere#Ņenaševa#Atmane#Bērziņa#Bolevics#Sohina#Smiltēns#Šafraneka#Stepaņenko#Brēmanis#Jenzis#Pagors#Lāce#Petkeviča#Zivtiņš#Butāns#Armaņeva#Zivtiņš#Simanovska#Svilāns",
+  "VOTEDEPSUFFIX": "##############################################################################################",
+  "FRACTION": "NA#PRO#NA#NA#NA#AS#NA#AS#AS#AS#JV#SV/AJ#SV/AJ#LPV#SV/AJ#AS#AS#LPV#AS#SV/AJ#NA#AS#AS#AS#NA#AS#LPV#AS#AS#AS#SV/AJ#NA#NA#AS#AS#SV/AJ#AS#AS#LPV#AS#AS#JV#PRO#LPV#PRO#LPV#AS#AS#LPV#SV/AJ#JV#AS#AS#AS#LPV#AS#AS#AS#PRO#SV/AJ#AS#PRO#JV#SV/AJ#AS#PRO#SV/AJ#AS#AS#LPV#AS#LPV#SV/AJ#PRO#LPV#JV#PRO#AS#JV#AS#SV/AJ#AS#LPV#SV/AJ#SV/AJ#AS#SV/AJ#PRO#LPV#LPV#NA#LPV#LPV#PRO#AS",
+  "RESULT": "Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Par#Par#Par#Par#Par#Par#Par#Atturas#Par#Par#Par#Par#Pret#Par#Par#Par#Par#Atturas#Par#Par#Par#Par#Par#Pret#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Pret#Par#Pret#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Pret#Par#Par#Pret#Par#Par#Par#Pret#Par#Par#Par#Par#Par#Par#Par#Pret#Par#Par#Pret#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Pret#Par#Par#Pret#Par#Par#Pret#Par",
+  "CANDIDATENAMES": "",
+  "CANDIDATERESULT": "",
+  "VOTESTATUS": "4",
+  "VOTETIMESTAMP": "26.11.2026 17:01:02",
+  "VOTEMOTIVE": " Par līdzatbildīgo komisiju. Grozījumi likumā “Par policiju” (6/Lp15), nodošana komisijām",
+  "VOTING_ID": "580f19e4-3d70-46ae-a461-c5ac2091cf7a",
+  "VOTERESULT_ABSTAIN": "2",
+  "VOTERESULT_AGAINST": "12",
+  "VOTERESULT_FOR": "73",
+  "VOTERESULT_REGISTERED": "95",
+  "VOTE_NUMBER": "19",
+  "VOTE_COMMENT": ""
+ },
+ "avots": {
+  "datu_kopa": "https://data.gov.lv/dati/lv/dataset/saeimas-sedes",
+  "fails": "15.Saeimas 2026.gada rudens sesija-9-vote",
+  "url": "https://data.gov.lv/dati/dataset/4f854a14-8861-449d-bb2a-832113734711/resource/8bf8db91-17f2-49ed-976d-51ef5699ee1d/download/15.saeimas-2026.gada-rudens-sesija-9-vote.xml",
+  "sha256": "02270dc8cb5dc5bd7e32a971e02aff70d57f53c626166f0f9de7909f36ebf84b",
+  "licence": "CC0-1.0 (data.gov.lv)",
+  "izdevejs": "Latvijas Republikas Saeima"
+ }
+}
