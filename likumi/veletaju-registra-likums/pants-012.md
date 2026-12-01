@@ -1,5 +1,5 @@
 12. pants. (1) Pārvalde sagatavo sākotnējo vēlētāju sarakstu:
-1) ne vēlāk kā 75 dienas pirms kārtējām pašvaldības domes vēlēšanām katram vēlēšanu apgabalam;
+1) ne vēlāk kā 36 dienas pirms kārtējām pašvaldības domes vēlēšanām katram vēlēšanu apgabalam;
 2) ne vēlāk kā 36 dienas pirms kārtējām Saeimas un Eiropas Parlamenta vēlēšanām;
 3) ne vēlāk kā 15 darbdienas pirms pašvaldības referenduma norises dienas tam vēlēšanu apgabalam, kurā notiks pašvaldības referendums;
 4) ne vēlāk kā 26 dienas pirms Saeimas vēlēšanām, ja Saeima ir atlaista vai atsaukta;
