@@ -12,4 +12,4 @@
 (7) Personas, kurām nav attiecīgo šaujamieroču glabāšanas atļaujas vai nēsāšanas atļaujas, treniņšaušanu vai šaušanu sporta sacensībās veic tikai sertificēta šaušanas instruktora vai trenera vadībā.
 (8) Nepilngadīgām personām, kuras sasniegušas šā panta sestajā daļā minēto vecumu, atļauts šautuvēs izmantot attiecīgās kategorijas šaujamieročus vai lielas enerģijas pneimatiskos ieročus tikai tad, ja treniņšaušanu organizē ar šaušanas sportu saistīta juridiskā persona vai izglītības iestāde vai ja nepilngadīgā persona šautuvi apmeklē vecāku vai likumisko pārstāvju pavadībā.
 (9) Šautuvēs aizliegts izmantot ieroci, kā arī uzturēties personām, kuras ir alkohola, narkotisko, psihotropo, toksisko vai citu apreibinošo vielu ietekmē. Minētajām personām aizliegts izsniegt ieročus un munīciju.
-(10) Kārtību, kādā Latvijā notiek treniņšaušana un šaušanas sporta sacensības, kā arī šautuvēs ievērojamos drošības noteikumus nosaka Ministru kabinets.
+(10) Kārtību, kādā Latvijā notiek treniņšaušana un šaušanas sacensības, kā arī šautuvēs ievērojamos drošības noteikumus nosaka Ministru kabinets.
