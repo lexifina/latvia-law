@@ -11,7 +11,7 @@
 7) kuras saņemtas no vēlētājiem, kas atsūtījuši vairākas pasta aploksnes.
 (4¹) Par nederīgām uzskatāmas no citiem vēlēšanu apgabaliem saņemtās reģistrācijas aploksnes:
 1) pēc kurām nevar identificēt vēlētāju;
-2) kuras nav apzīmogotas ar atrašanās vietas pašvaldības vēlēšanu komisijas zīmogu;
+2) kuras nav apzīmogotas ar atrašanās vietas attiecīgās vēlēšanu komisijas zīmogu;
 3) ja attiecīgā persona nav reģistrēta vēlētāju sarakstā attiecīgajā vēlēšanu apgabalā;
 4) ja, pēc Elektroniskā tiešsaistes vēlētāju reģistra ziņām, attiecīgā persona jau ir balsojusi.
 (5) Derīgās pasta un reģistrācijas aploksnes novieto vienkopus un balsotāju sarakstā izdara atzīmi, ka saņemta derīga pasta vai reģistrācijas aploksne. Derīgo pasta un reģistrācijas aplokšņu kopskaitu ieraksta vēlēšanu gaitas žurnālā. Nederīgās pasta un reģistrācijas aploksnes neatver, bet to kopskaitu ieraksta vēlēšanu gaitas žurnālā.
