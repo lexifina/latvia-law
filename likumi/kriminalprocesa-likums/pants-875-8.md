@@ -1,2 +1,3 @@
 875.⁸ pants. Eiropas izmeklēšanas rīkojumā lūgtās procesuālās darbības izpilde
-Eiropas izmeklēšanas rīkojumā lūgtās procesuālās darbības izpilde notiek, ievērojot šajā likumā noteikto kārtību par procesuālo darbību veikšanu un starptautisko sadarbību krimināltiesību jomā.
+(1) Eiropas izmeklēšanas rīkojumā lūgtās procesuālās darbības izpilde notiek, ievērojot šajā likumā noteikto kārtību par procesuālo darbību veikšanu un starptautisko sadarbību krimināltiesību jomā.
+(2) Elektronisko pierādījumu vākšanas nolūkā izdotais Eiropas izmeklēšanas rīkojums un lēmums, kas izdots saskaņā ar Konvenciju par Eiropas Savienības dalībvalstu savstarpēju palīdzību krimināllietās, ko padome pieņēmusi saskaņā ar Līguma par Eiropas Savienību 34. pantu, nododams izpildei pakalpojumu sniedzējam, tā iedibinājumam vai tā ieceltajam juridiskajam pārstāvim.

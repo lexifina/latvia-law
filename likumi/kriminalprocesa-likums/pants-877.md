@@ -5,3 +5,4 @@
 2) paziņot procesuālās darbības veikšanas vietu un laiku;
 3) veikt procesuālo darbību, izmantojot tehniskos līdzekļus.
 (3) Ja ārvalsts pieprasa papildu informāciju, to sniedz kompetentā iestāde, nepieciešamības gadījumā konsultējoties ar lūguma iesniedzēju.
+(4) Ja, izpildot lūgumu par procesuālās darbības veikšanu ārvalstī, iegūto informāciju nepieciešams nodot citai ārvalstij, procesa virzītājs lūdz tās ārvalsts piekrišanu, kura ir sniegusi šo informāciju.

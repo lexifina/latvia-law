@@ -1,0 +1,4 @@
+919. pants. Eiropas e-pierādījumu sniegšanas rīkojuma un Eiropas e-pierādījumu saglabāšanas rīkojuma izpildes kārtība
+(1) Pēc tam kad izpildes iestāde, pieņemot atbilstošu lēmumu, saskaņā ar regulas Nr. 2023/1543 16. panta 4. punktu Eiropas e-pierādījumu sniegšanas rīkojumu vai saskaņā ar regulas Nr. 2023/1543 16. panta 5. punktu Eiropas e-pierādījumu saglabāšanas rīkojumu ir atzinusi par izpildāmu, pakalpojumu sniedzējam ir pienākums to labprātīgi izpildīt termiņos, kas ir līdzvērtīgi tiem, kādi bija sākotnēji noteikti Eiropas e-pierādījumu sniegšanas rīkojuma vai Eiropas e-pierādījumu saglabāšanas rīkojuma izpildei.
+(2) Šā panta pirmajā daļā minētos lēmumus, izņemot regulas Nr. 2023/1543 16. panta 6. punktā minēto gadījumu, var pieņemt rezolūcijas veidā. Lēmums nav pārsūdzams.
+(3) Lēmumu izpildes iestāde paziņo personai šā likuma 321. panta piektajā daļā noteiktajā kārtībā.

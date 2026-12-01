@@ -1,0 +1,1 @@
+100. Procesa virzītājs lēmumu par arestēto kapitālsabiedrības kapitāla daļu vai akciju nodošanu pārvaldībā saskaņā ar šā likuma 365.¹ pantu un lēmumu par arestēto finanšu instrumentu nodošanu pārvaldībā saskaņā ar šā likuma 365.² pantu var pieņemt kriminālprocesā, kas uzsākts pēc šā likuma 365.¹ un 365.² panta stāšanās spēkā.

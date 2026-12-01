@@ -11,4 +11,6 @@ Likumā iekļautas tiesību normas, kas izriet no:
 10) Eiropas Parlamenta un Padomes 2016. gada 9. marta direktīvas (ES) 2016/343 par to, lai nostiprinātu konkrētus nevainīguma prezumpcijas aspektus un tiesības piedalīties klātienē lietas izskatīšanā tiesā kriminālprocesā;
 11) Eiropas Parlamenta un Padomes 2016. gada 11. maija direktīvas (ES) 2016/800 par procesuālajām garantijām bērniem, kuri ir aizdomās turētie vai apsūdzētie kriminālprocesā;
 12) Eiropas Parlamenta un Padomes 2016. gada 26. oktobra direktīvas (ES) 2016/1919 par juridisko palīdzību aizdomās turētajiem un apsūdzētajiem kriminālprocesā un pieprasītajām personām Eiropas apcietināšanas ordera procesā;
-13) Eiropas Parlamenta un Padomes 2024. gada 13. jūnija direktīvas (ES) 2024/1712, ar ko groza direktīvu 2011/36/ES par cilvēku tirdzniecības novēršanu un apkarošanu un cietušo aizsardzību.
+13) Eiropas Parlamenta un Padomes 2024. gada 13. jūnija direktīvas (ES) 2024/1712, ar ko groza direktīvu 2011/36/ES par cilvēku tirdzniecības novēršanu un apkarošanu un cietušo aizsardzību;
+14) Eiropas Parlamenta un Padomes 2023. gada 12. jūlija direktīvas (ES) 2023/1544, ar ko paredz saskaņotus noteikumus par izraudzīto iedibinājumu izraudzīšanos un juridisko pārstāvju iecelšanu elektronisko pierādījumu vākšanai kriminālprocesā;
+15) Eiropas Parlamenta un Padomes 2024. gada 24. aprīļa direktīvas (ES) 2024/1260 par aktīvu atgūšanu un konfiskāciju.
