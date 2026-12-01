@@ -82,3 +82,4 @@ c) pirkuma līgums, kas rada tiesības uz īpašu piekļuvi jaunajam ļoti augst
 (7) Termini "nodibinājums" un "biedrība" šajā likumā lietoti Biedrību un nodibinājumu likuma izpratnē.
 (8) Termini "patērētājs", "pastāvīgs informācijas nesējs" un "tiešsaistes saskarne" šajā likumā lietoti Patērētāju tiesību aizsardzības likuma izpratnē.
 (9) Termini "krīze" un "krīzes vadība" šajā likumā lietoti Nacionālās drošības likuma izpratnē.
+(10) Termini "Eiropas e-pierādījumu sniegšanas rīkojums" un "Eiropas e-pierādījumu saglabāšanas rīkojums" šajā likumā lietoti Eiropas Parlamenta un Padomes 2023. gada 12. jūlija regulas (ES) 2023/1543 par Eiropas e-pierādījumu sniegšanas rīkojumiem un Eiropas e‑pierādījumu saglabāšanas rīkojumiem e-pierādījumu gūšanai kriminālprocesā un brīvības atņemšanas sodu izpildei pēc kriminālprocesa izpratnē.
