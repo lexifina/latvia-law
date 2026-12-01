@@ -1,0 +1,2 @@
+20.² pants. Eiropas e-pierādījumu sniegšanas rīkojuma un Eiropas e-pierādījumu saglabāšanas rīkojuma vai ar tiem saistīto datu konfidencialitātes, slepenības vai integritātes nenodrošināšana
+Par Eiropas e-pierādījumu sniegšanas rīkojuma un Eiropas e-pierādījumu saglabāšanas rīkojuma vai ar tiem saistīto datu konfidencialitātes, slepenības vai integritātes nenodrošināšanu informācijas sabiedrības pakalpojumu sniedzējam piemēro naudas sodu līdz diviem procentiem no tā kopējā gada apgrozījuma visā pasaulē iepriekšējā finanšu gadā.

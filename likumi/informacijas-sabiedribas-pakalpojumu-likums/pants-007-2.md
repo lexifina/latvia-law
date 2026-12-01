@@ -1,0 +1,2 @@
+7.² pants. Informācijas izsniegšana kriminālprocesa mērķiem
+Starptautiskajos tiesību aktos noteiktajos gadījumos informācijas sabiedrības pakalpojumu sniedzējam, kura rīcībā ir informācijas sabiedrības pakalpojuma lietotāja dati, ir pienākums izpildīt ārvalsts tiesībaizsardzības iestāžu pieprasījumu kriminālprocesā. Ministru kabinets nosaka kārtību, kādā informācijas sabiedrības pakalpojumu lietotāju identifikācijas dati tiek nodoti ārvalsts tiesībaizsardzības iestādēm.

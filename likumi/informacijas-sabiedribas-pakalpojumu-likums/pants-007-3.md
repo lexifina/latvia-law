@@ -1,0 +1,2 @@
+7.³ pants. Eiropas e-pierādījumu sniegšanas rīkojuma un Eiropas e-pierādījumu saglabāšanas rīkojuma izpilde
+Informācijas sabiedrības pakalpojumu sniedzējs, kas nodrošina iespēju pakalpojuma lietotājiem sazināties savā starpā vai iespēju glabāt vai citā veidā apstrādāt datus to pakalpojuma lietotāju vārdā, kuriem pakalpojums tiek sniegts, ar nosacījumu, ka datu glabāšana ir lietotājiem sniegtā pakalpojuma pamatelements, izpilda Eiropas e-pierādījumu sniegšanas rīkojumu un Eiropas e-pierādījumu saglabāšanas rīkojumu saskaņā ar regulu Nr. 2023/1543.

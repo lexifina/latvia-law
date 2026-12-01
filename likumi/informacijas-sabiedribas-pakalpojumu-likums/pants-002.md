@@ -7,3 +7,4 @@
 (2) Šis likums attiecas uz informācijas sabiedrības pakalpojumu sniegšanu, izņemot jomas, ko reglamentē normatīvie akti par:
 1) izlozēm un azartspēlēm, kurās paredzēts naudas laimests;
 2) personas datu aizsardzību.
+(3) Šā panta otrās daļas 2. punktā minētais izņēmums neattiecas uz šā likuma 13.¹ pantā noteiktajiem piekļuves ierobežošanas pasākumiem.
