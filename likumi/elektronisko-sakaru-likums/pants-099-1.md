@@ -1,0 +1,2 @@
+99.¹ pants. Datu izsniegšana kriminālprocesa mērķiem
+Starptautiskajos tiesību aktos noteiktajos gadījumos elektronisko sakaru pakalpojumu sniedzējam, kura rīcībā ir galalietotāja dati, kā arī domēnu vārdu reģistrācijas pakalpojumu sniedzējam ir pienākums izpildīt ārvalsts tiesībaizsardzības iestāžu pieprasījumu kriminālprocesā. Ministru kabinets nosaka kārtību, kādā ārvalsts tiesībaizsardzības iestādei tiek nodoti galalietotāja identifikācijas dati un domēnu vārdu reģistrācijas informācija.
