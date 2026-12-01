@@ -14,4 +14,5 @@
 5) "tiešsaistes starpniecības platformu pakalpojumu sniedzējs" atbilst regulā Nr. 2019/1150 lietotajam terminam "tiešsaistes starpniecības pakalpojumu sniedzējs";
 6) "satura sniedzējs" atbilst Eiropas Parlamenta un Padomes 2021. gada 29. aprīļa regulas (ES) 2021/784 par vēršanos pret teroristiska satura izplatīšanu tiešsaistē (turpmāk - regula Nr. 2021/784) 2. panta 2. punktā lietotajam terminam;
 7) "starpniecības pakalpojums" atbilst Eiropas Parlamenta un Padomes 2022. gada 19. oktobra regulas (ES) 2022/2065 par digitālo pakalpojumu vienoto tirgu un ar ko groza direktīvu 2000/31/EK (Digitālo pakalpojumu akts) (turpmāk - Digitālo pakalpojumu akts) 3. panta "g" apakšpunktā lietotajam terminam;
-8) "tiešsaistes saskarne" atbilst Digitālo pakalpojumu akta 3. panta "m" apakšpunktā lietotajam terminam.
+8) "tiešsaistes saskarne" atbilst Digitālo pakalpojumu akta 3. panta "m" apakšpunktā lietotajam terminam;
+9) "Eiropas e-pierādījumu sniegšanas rīkojums" un "Eiropas e-pierādījumu saglabāšanas rīkojums" atbilst Eiropas Parlamenta un Padomes 2023. gada 12. jūlija regulas (ES) 2023/1543 par Eiropas e-pierādījumu sniegšanas rīkojumiem un Eiropas e-pierādījumu saglabāšanas rīkojumiem e-pierādījumu gūšanai kriminālprocesā un brīvības atņemšanas sodu izpildei pēc kriminālprocesa (turpmāk - regula Nr. 2023/1543) 3. panta 1. un 2. punktā lietotajiem terminiem.
