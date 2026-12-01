@@ -1,0 +1,1 @@
+99. Līdz šā likuma 365. panta otrajā, septītajā, desmitajā un vienpadsmitajā daļā minēto Ministru kabineta noteikumu spēkā stāšanās dienai ir spēkā Ministru kabineta 2011. gada 27. decembra noteikumi Nr. 1025 "Noteikumi par rīcību ar lietiskajiem pierādījumiem un arestēto mantu", ciktāl tie nav pretrunā ar šo likumu.

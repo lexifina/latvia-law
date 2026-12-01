@@ -6,5 +6,5 @@
 3) pieteikumu, ko par mantas piederību piesaka trešā persona.
 (3) (Izslēgta ar 22.06.2017. likumu)
 (3¹) Uzliekot arestu mantai, par arestētiem ir uzskatāmi arī visi civilie augļi, kas personai rodas vai pienākas no arestētās mantas.
-(4) Ja mantu izņem, protokolā norāda, kas tieši tiek izņemts, kur un kam nodots glabāšanā.
+(4) Ja mantu izņem, protokolā norāda, kas tieši tiek izņemts, kur un kam nodots glabāšanā vai pārvaldībā.
 (5) Ja aresta uzlikšanas laikā izdarīts mēģinājums slēpt mantu, to iznīcināt vai bojāt, par to ieraksta protokolā.

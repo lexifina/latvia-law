@@ -1,0 +1,1 @@
+97. Šā likuma 192.¹ pants stājas spēkā vienlaikus ar likumu "Par Eiropas Padomes Konvencijas par kibernoziegumiem otro papildu protokolu par pastiprinātu sadarbību un elektronisko pierādījumu izpaušanu.
