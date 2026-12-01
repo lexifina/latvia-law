@@ -1,6 +1,6 @@
-33.¹ pants. (1) Vēlētājs, kurš uzturas ārvalstī, vēlēšanās var piedalīties, balsojot pa pastu. Vēlētājs var pieteikties balsošanai pa pastu 50 dienas pirms vēlēšanu dienas, bet ne vēlāk kā astoņas dienas pirms vēlēšanu dienas.
+33.¹ pants. (1) Vēlētājs, kurš uzturas ārvalstī, vēlēšanās var piedalīties, balsojot pa pastu. Vēlētājs var pieteikties balsošanai pa pastu 35 dienas pirms vēlēšanu dienas, bet ne vēlāk kā astoņas dienas pirms vēlēšanu dienas.
 (2) Pieteikumu balsošanai pa pastu vēlētājs iesniedz:
-1) izmantojot valsts pārvaldes pakalpojumu portālā www.latvija.gov.lv vai Pilsonības un migrācijas lietu pārvaldes oficiālajā tīmekļvietnē pieejamo bezmaksas elektronisko pakalpojumu;
+1) izmantojot valsts pārvaldes pakalpojumu portālā www.latvija.gov.lv;
 2) (izslēgts ar 24.10.2024. likumu);
 3) (izslēgts ar 24.10.2024. likumu);
 4) (izslēgts ar 24.10.2024. likumu).

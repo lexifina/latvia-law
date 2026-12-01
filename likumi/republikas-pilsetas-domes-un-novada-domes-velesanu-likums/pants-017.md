@@ -2,7 +2,7 @@
 1) kandidātu sarakstā ietvertā kandidāta parakstīts paziņojums, ka viņš piekrīt kandidēt attiecīgajās domes vēlēšanās un piekrīt savu personas datu apstrādei, kas veicama saskaņā ar šā likuma prasībām;
 2) kandidātu sarakstā ietvertā kandidāta parakstīta deklarācija, ka viņš atbilst šā likuma 8.panta prasībām un uz viņu neattiecas šā likuma 9.pantā minētie ierobežojumi;
 3) šādas katra sarakstā ietvertā kandidāta parakstītas ziņas:
-a) kandidāta vārds, uzvārds, dzimšanas gads, datums un mēnesis, dzimums, ja vēlas, - arī tautība,
+a) kandidāta vārds, uzvārds, dzimšanas gads, dzimums, ja vēlas, - arī tautība,
 b) personas kods,
 c) ārvalsts pilsonība (pavalstniecība), ja tāda ir,
 d) reģistrētā vai deklarētā dzīvesvieta (pašvaldības administratīvā teritorija),
@@ -14,7 +14,7 @@ i) (izslēgts ar 11.11.2004. likumu),
 j) ja kandidāts ir citas Eiropas Savienības dalībvalsts pilsonis, - kandidāta apliecinājums, ka Eiropas Savienības dalībvalstī, kuras pilsonis viņš ir, viņam nav ar tiesas spriedumu liegtas tiesības kandidēt un tikt ievēlētam;
 4) visu sarakstā ietverto kandidātu parakstīta priekšvēlēšanu programma, kuras apjoms nedrīkst pārsniegt 4000 iespiedzīmes.
 (2) (Izslēgta ar 24.10.2024. likumu)
-(3) Ja par kandidātu ir pieteikta persona, kura nav bez pārtraukuma vismaz pēdējos 10 mēnešus pirms kandidātu saraksta iesniegšanas dienas reģistrēta dzīvesvietā attiecīgās pašvaldības administratīvajā teritorijā, bet ir šajā teritorijā nostrādājusi (kā darba ņēmējs vai pašnodarbinātais atbilstoši likumam "Par valsts sociālo apdrošināšanu") vismaz pēdējos četrus mēnešus pirms kandidātu saraksta iesniegšanas dienas, kandidātu sarakstam jāpievieno arī attiecīgi darba devēja vai Valsts ieņēmumu dienesta izziņa.
+(3) Ja par kandidātu ir pieteikta persona, kura nav bez pārtraukuma vismaz pēdējos 10 mēnešus pirms kandidātu saraksta iesniegšanas dienas reģistrēta dzīvesvietā attiecīgās pašvaldības administratīvajā teritorijā, bet ir šajā teritorijā nostrādājusi (kā darba ņēmējs vai pašnodarbinātais atbilstoši likumam "Par valsts sociālo apdrošināšanu") vismaz pēdējos četrus mēnešus pirms kandidātu saraksta iesniegšanas dienas, kandidātu sarakstam jāpievieno arī attiecīgi darba devēja izziņa vai Valsts ieņēmumu dienesta informācija.
 (4) (Izslēgta ar 09.05.2002. likumu)
 (5) Ja par kandidātu ir pieteikta persona, kura saraksta iesniegšanas dienā ieņem kādu no šā likuma 10. pantā minētajiem amatiem, kandidātu sarakstam jāpievieno attiecīgās personas parakstīts paziņojums, ka ievēlēšanas gadījumā tā mēneša laikā izbeigs attiecīgā amata (dienesta) pildīšanu.
 (6) Ja kandidātu saraksta nosaukums sakrīt ar kādas reģistrētas politiskās partijas vai reģistrētu politisko partiju reģistrētas apvienības nosaukumu, kandidātu sarakstam pievienojams šīs politiskās partijas vai politisko partiju apvienības lēmējinstitūcijas pilnvarojums saraksta iesniedzējiem iesniegt kandidātu sarakstu attiecīgās domes vēlēšanām.
