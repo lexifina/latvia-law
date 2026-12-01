@@ -1,3 +1,3 @@
-37.pants. Asistenti
-(1) Asistenta amatā var ievēlēt personas ar doktora vai maģistra grādu. Asistentus ievēlē fakultātes dome vai institūta padome uz sešiem gadiem un, ja viņiem nav doktora grāda, ne vairāk kā divas reizes pēc kārtas.
+37. pants. Asistenti
+(1) Asistenta - zinātniskā asistenta vai asistenta studiju darbā - amatā var nodarbināt personu, kurai ir vismaz maģistra grāds.
 (2) Asistentu uzdevumus nosaka augstskola.
