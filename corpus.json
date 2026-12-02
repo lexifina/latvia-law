@@ -1,0 +1,17 @@
+{
+ "corpus": "lv/national/acts",
+ "path": "latvia/national/acts",
+ "acts": 4,
+ "future_branch": "nakotne",
+ "publisher": "Latvijas Vēstnesis (likumi.lv)",
+ "name": "Latvia",
+ "code": "LV",
+ "language": "lv",
+ "coverage": "4 acts, 152 dated versions from 1922-11-07 to 2026-10-15",
+ "history": "in-force",
+ "history_from": "1922-11-07",
+ "record_to": "2026-10-29",
+ "checked_on": "2026-10-29",
+ "record_note": "Publisher: Latvijas Vēstnesis (likumi.lv).",
+ "in_force_trailer": "In-force"
+}
