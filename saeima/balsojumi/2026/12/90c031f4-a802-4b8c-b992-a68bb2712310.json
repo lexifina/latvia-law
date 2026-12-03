@@ -1,0 +1,40 @@
+{
+ "ieraksta_veids": "Saeimas sēdes balsojums",
+ "saeima": 15,
+ "sesija": "2026.gada rudens sesija",
+ "sede": 9,
+ "datums": "2026-12-03",
+ "ieraksts": {
+  "dkp_id": "6d95a3e5-1dca-430b-99aa-73f0e1bf40ad",
+  "lastmodtime": "\"AAAAAAKrMX4=\"",
+  "dk_status": "6",
+  "VOTEISHIDDEN": "0",
+  "VOTEISCANDIDATE": "0",
+  "VOTEWITHSIGNS": "0",
+  "NAME": "Regīna#Dana#Jekaterina#Olga#Edmunds#Maija#Eduards#Ļubova#Aivars#Ainārs#Andrejs#Aleksejs#Aleksandrs#Ramona#Roberts#Jevgēnija#Renārs#Edmunds#Jūlija#Raivis#Aiva#Luīze#Gita#Rolands#Pēteris#Ģirts#Dagnis#Juris#Jānis#Uģis#Andis#Valdis#Ilmārs#Ivars#Lauris#Raimonds#Māris#Linda#Andrejs#Ināra#Raimonds#Baiba#Guntars#Agnese#Atis#Anete#Natālija#Mārtiņš#Jānis#Juris#Inga#Edvards#Rūdolfs#Nellija#Mārtiņš#Leontijs#Aleksejs#Karīna#Māris#Andris#Mairita#Māris#Māris#Inna#Jurģis#Jānis#Valdis#Jānis#Jānis#Artūrs#Andris#Ainars#Mārtiņš#Karina#Selma Teodora#Inese#Baiba#Valters#Jūlija#Vjačeslavs#Jānis#Andrejs#Agnese#Andris#Artūrs#Jānis#Andrejs#Dāvis#Evika#Edgars#Liene",
+  "SURNAME": "Ločmele#Šlesere#Ivanova#Petkeviča#Zivtiņš#Armaņeva#Zivtiņš#Švecova#Kraps#Šlesers#Klementjevs#Mackevičs#Bartaševičs#Petraviča#Žemaitis#Šafraneka#Putniņš#Jurēvics#Stepaņenko#Kalējs#Vīksna#Utāne#Plaude#Keišs#Dimants#Lapiņš#Straubergs#Viļums#Grasbergs#Mitrevics#Caunītis#Kārkliņš#Luksts#Āboliņš#Gruntmanis#Vējonis#Kučinskis#Matisone#Judins#Mūrniece#Bergmanis#Braže#Vītols#Kupača#Švinka#Biķe#Ābola#Prīsis#Liepiņš#Lazdiņš#Bērziņa#Smiltēns#Brēmanis#Kleinberga#Brencis#Morozs#Ignatjevs#Miķelsone#Dadzis#Skride#Lūse#Trušelis#Ozoliņš#Djeri#Klotiņš#Urtāns#Kotāns#Džeriņš#Stērninieks#Klēbahs#Šuvajevs#Latkovskis#Hiršs#Sprūde#Levrence#Lībiņa-Egnere#Atmane#Bolevics#Sohina#Stepaņenko#Jenzis#Pagors#Lāce#Sprūds#Butāns#Vitenbergs#Svilāns#Melnalksnis#Siliņa#Dārznieks#Apine",
+  "VOTEDEPSUFFIX": "##########################################################################################",
+  "FRACTION": "LPV#LPV#LPV#LPV#LPV#LPV#LPV#SV/AJ#LPV#LPV#LPV#LPV#LPV#LPV#LPV#LPV#AS#JV#SV/AJ#AS#AS#AS#SV/AJ#NA#AS#NA#AS#AS#NA#NA#AS#AS#AS#NA#AS#AS#AS#AS#JV#NA#AS#JV#AS#AS#PRO#AS#SV/AJ#AS#AS#AS#JV#AS#SV/AJ#AS#AS#SV/AJ#SV/AJ#AS#AS#AS#PRO#AS#AS#SV/AJ#NA#AS#AS#AS#AS#SV/AJ#PRO#JV#PRO#SV/AJ#PRO#JV#AS#AS#SV/AJ#SV/AJ#AS#SV/AJ#PRO#PRO#NA#NA#AS#AS#JV#SV/AJ#AS",
+  "RESULT": "Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Atturas#Par#Pret#Atturas#Atturas#Atturas#Pret#Par#Atturas#Par#Atturas#Atturas#Par#Par#Atturas#Atturas#Atturas#Par#Atturas#Atturas#Atturas#Atturas#Par#Par#Atturas#Par#Atturas#Atturas#Par#Atturas#Pret#Atturas#Atturas#Atturas#Par#Atturas#Pret#Atturas#Atturas#Pret#Pret#Atturas#Atturas#Atturas#Par#Atturas#Atturas#Pret#Par#Atturas#Atturas#Atturas#Atturas#Pret#Par#Par#Par#Pret#Par#Par#Atturas#Atturas#Pret#Pret#Atturas#Pret#Par#Par#Par#Par#Atturas#Atturas#Par#Pret#Par",
+  "CANDIDATENAMES": "",
+  "CANDIDATERESULT": "",
+  "VOTESTATUS": "4",
+  "VOTETIMESTAMP": "03.12.2026 09:05:05",
+  "VOTEMOTIVE": "Par likumprojekta Grozījumi Filmu likumā (Saeimas kārtības ruļļa 39.p. kārtībā) (47/Lp15), 1.lasījums iekļaušanu Saeimas sēdes darba kārtībā",
+  "VOTING_ID": "90c031f4-a802-4b8c-b992-a68bb2712310",
+  "VOTERESULT_ABSTAIN": "38",
+  "VOTERESULT_AGAINST": "13",
+  "VOTERESULT_FOR": "24",
+  "VOTERESULT_REGISTERED": "91",
+  "VOTE_NUMBER": "21",
+  "VOTE_COMMENT": ""
+ },
+ "avots": {
+  "datu_kopa": "https://data.gov.lv/dati/lv/dataset/saeimas-sedes",
+  "fails": "15.Saeimas 2026.gada rudens sesija-9-vote",
+  "url": "https://data.gov.lv/dati/dataset/4f854a14-8861-449d-bb2a-832113734711/resource/8bf8db91-17f2-49ed-976d-51ef5699ee1d/download/15.saeimas-2026.gada-rudens-sesija-9-vote.xml",
+  "sha256": "02270dc8cb5dc5bd7e32a971e02aff70d57f53c626166f0f9de7909f36ebf84b",
+  "licence": "CC0-1.0 (data.gov.lv)",
+  "izdevejs": "Latvijas Republikas Saeima"
+ }
+}
