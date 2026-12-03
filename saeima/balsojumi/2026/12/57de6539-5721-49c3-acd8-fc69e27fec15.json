@@ -1,0 +1,40 @@
+{
+ "ieraksta_veids": "Saeimas sēdes balsojums",
+ "saeima": 15,
+ "sesija": "2026.gada rudens sesija",
+ "sede": 11,
+ "datums": "2026-12-03",
+ "ieraksts": {
+  "dkp_id": "abfb08c8-dd44-4d3c-a4c0-5e4b14429bd0",
+  "lastmodtime": "\"AAAAAAKsEpE=\"",
+  "dk_status": "6",
+  "VOTEISHIDDEN": "0",
+  "VOTEISCANDIDATE": "0",
+  "VOTEWITHSIGNS": "0",
+  "NAME": "Regīna#Krista#Dana#Jekaterina#Olga#Edmunds#Maija#Eduards#Aivars#Ainārs#Andrejs#Raimonds#Aleksejs#Aleksandrs#Ramona#Roberts#Jevgēnija#Renārs#Edmunds#Jūlija#Raivis#Aiva#Luīze#Gita#Rolands#Pēteris#Ģirts#Dagnis#Juris#Jānis#Uģis#Andis#Valdis#Ilmārs#Ivars#Lauris#Māris#Linda#Andrejs#Ināra#Raimonds#Baiba#Guntars#Agnese#Atis#Anete#Natālija#Mārtiņš#Jānis#Juris#Līga#Antoņina#Inga#Edvards#Rūdolfs#Nellija#Mārtiņš#Leontijs#Edvīns#Aleksejs#Karīna#Māris#Andris#Mairita#Māris#Māris#Inna#Jurģis#Jānis#Valdis#Jānis#Jānis#Artūrs#Andris#Ainars#Mārtiņš#Karina#Inese#Baiba#Valters#Jūlija#Vjačeslavs#Jānis#Andrejs#Agnese#Andris#Artūrs#Jana#Jānis#Andrejs#Liene#Dāvis#Evika#Edgars#Ļubova",
+  "SURNAME": "Ločmele#Burāne#Šlesere#Ivanova#Petkeviča#Zivtiņš#Armaņeva#Zivtiņš#Kraps#Šlesers#Klementjevs#Vējonis#Mackevičs#Bartaševičs#Petraviča#Žemaitis#Šafraneka#Putniņš#Jurēvics#Stepaņenko#Kalējs#Vīksna#Utāne#Plaude#Keišs#Dimants#Lapiņš#Straubergs#Viļums#Grasbergs#Mitrevics#Caunītis#Kārkliņš#Luksts#Āboliņš#Gruntmanis#Kučinskis#Matisone#Judins#Mūrniece#Bergmanis#Braže#Vītols#Kupača#Švinka#Biķe#Ābola#Prīsis#Liepiņš#Lazdiņš#Meņģelsone#Ņenaševa#Bērziņa#Smiltēns#Brēmanis#Kleinberga#Brencis#Morozs#Šnore#Ignatjevs#Miķelsone#Dadzis#Skride#Lūse#Trušelis#Ozoliņš#Djeri#Klotiņš#Urtāns#Kotāns#Džeriņš#Stērninieks#Klēbahs#Šuvajevs#Latkovskis#Hiršs#Sprūde#Lībiņa-Egnere#Atmane#Bolevics#Sohina#Stepaņenko#Jenzis#Pagors#Lāce#Sprūds#Butāns#Simanovska#Vitenbergs#Svilāns#Apine#Melnalksnis#Siliņa#Dārznieks#Švecova",
+  "VOTEDEPSUFFIX": "##############################################################################################",
+  "FRACTION": "LPV#PRO#LPV#LPV#LPV#LPV#LPV#LPV#LPV#LPV#LPV#AS#LPV#LPV#LPV#LPV#LPV#AS#JV#SV/AJ#AS#AS#AS#SV/AJ#NA#AS#NA#AS#AS#NA#NA#AS#AS#AS#NA#AS#AS#AS#JV#NA#AS#JV#AS#AS#PRO#AS#SV/AJ#AS#AS#AS#AS#PRO#JV#AS#SV/AJ#AS#AS#SV/AJ#NA#SV/AJ#AS#AS#AS#PRO#AS#AS#SV/AJ#NA#AS#AS#AS#AS#SV/AJ#PRO#JV#PRO#SV/AJ#JV#AS#AS#SV/AJ#SV/AJ#AS#SV/AJ#PRO#PRO#NA#PRO#NA#AS#AS#AS#JV#SV/AJ#SV/AJ",
+  "RESULT": "Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Pret#Par#Par#Pret#Pret#Pret#Par#Pret#Pret#Atturas#Pret#Pret#Pret#Pret#Pret#Pret#Pret#Pret#Pret#Pret#Atturas#Par#Atturas#Pret#Par#Pret#Pret#Atturas#Pret#Par#Pret#Pret#Pret#Pret#Atturas#Par#Pret#Par#Pret#Pret#Par#Atturas#Par#Pret#Pret#Pret#Pret#Pret#Pret#Par#Atturas#Pret#Pret#Pret#Pret#Par#Atturas#Par#Atturas#Par#Par#Pret#Pret#Par#Par#Pret#Par#Atturas#Atturas#Pret#Pret#Pret#Pret#Pret#Pret#Par#Par#Par",
+  "CANDIDATENAMES": "",
+  "CANDIDATERESULT": "",
+  "VOTESTATUS": "4",
+  "VOTETIMESTAMP": "03.12.2026 14:20:15",
+  "VOTEMOTIVE": "Grozījumi Naftas produktu cenu pieauguma ierobežošanas likumā (17/Lp15), nodošana komisijām",
+  "VOTING_ID": "57de6539-5721-49c3-acd8-fc69e27fec15",
+  "VOTERESULT_ABSTAIN": "11",
+  "VOTERESULT_AGAINST": "46",
+  "VOTERESULT_FOR": "21",
+  "VOTERESULT_REGISTERED": "95",
+  "VOTE_NUMBER": "3",
+  "VOTE_COMMENT": ""
+ },
+ "avots": {
+  "datu_kopa": "https://data.gov.lv/dati/lv/dataset/saeimas-sedes",
+  "fails": "15.Saeimas 2026.gada rudens sesija-11-vote",
+  "url": "https://data.gov.lv/dati/dataset/4f854a14-8861-449d-bb2a-832113734711/resource/e7e52bb8-8fd2-408d-acf8-34023fde7dcc/download/15.saeimas-2026.gada-rudens-sesija-11-vote.xml",
+  "sha256": "22dc2205731281d5a04df1c05f438b6339d9d19190104a4586c8ff7eccda5af5",
+  "licence": "CC0-1.0 (data.gov.lv)",
+  "izdevejs": "Latvijas Republikas Saeima"
+ }
+}
