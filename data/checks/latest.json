@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T05:11:38Z",
+ "generated": "2026-12-06T05:19:05Z",
  "latest": {
   "eu-nim|latvia/national/acts": {
    "attempt": 1,
@@ -15,11 +15,11 @@
     "repo": 5827,
     "source_in_scope": 5833
    },
-   "check_id": "lv-eu-nim-20261205T051126Z",
+   "check_id": "lv-eu-nim-20261206T051635Z",
    "commits": null,
    "corpus": "latvia/national/acts",
    "error": null,
-   "finished": "2026-12-05T05:11:37Z",
+   "finished": "2026-12-06T05:19:03Z",
    "flags": [
     {
      "detail": "3 items new or changed at the source over 7 days ago are not here yet",
@@ -34,7 +34,7 @@
     "changed": [],
     "removed": []
    },
-   "requests": 1,
+   "requests": 3,
    "runner": "lawwatch latvia (b885292787)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -44,7 +44,7 @@
    },
    "snapshot": "2026-11-27",
    "source": "eu-nim",
-   "started": "2026-12-05T05:11:26Z",
+   "started": "2026-12-06T05:16:35Z",
    "unexplained": 0,
    "verify": null
   },
@@ -57,38 +57,38 @@
     "method": "the official gazette \"Latvijas Vēstnesis\" (www.vestnesis.lv/ta/id/<id>, the act as officially published; check, update and verify read likumi.lv's consolidated text): a change published this check, every run of words it put in found in the amending law as published (letters and digits); a new law, and a sampled law held in one version, every unit found in its own publication",
     "rows": [
      {
-      "id": "324248",
-      "published": false,
-      "read": "https://www.vestnesis.lv/ta/id/324248",
-      "units": 7,
+      "commit": "IAL: 71. pants (Saeimas 18.12.2025. likums)",
+      "id": "305818",
+      "published": true,
+      "read": "https://www.vestnesis.lv/ta/id/365607",
       "verdict": "match_new"
      },
      {
-      "id": "68328",
-      "published": false,
-      "read": "https://www.vestnesis.lv/ta/id/68328",
-      "units": 11,
+      "commit": "ESL: 6 provisions (Saeimas 29.10.2026. likums)",
+      "id": "334345",
+      "published": true,
+      "read": "https://www.vestnesis.lv/ta/id/372261",
       "verdict": "match_new"
      },
      {
-      "id": "40063",
+      "id": "45078",
       "published": false,
-      "read": "https://www.vestnesis.lv/ta/id/40063",
-      "units": 10,
-      "verdict": "match_new"
-     },
-     {
-      "id": "270325",
-      "published": false,
-      "read": "https://www.vestnesis.lv/ta/id/270325",
+      "read": "https://www.vestnesis.lv/ta/id/45078",
       "units": 8,
       "verdict": "match_new"
      },
      {
-      "id": "15162",
+      "id": "347689",
       "published": false,
-      "read": "https://www.vestnesis.lv/ta/id/15162",
-      "units": 4,
+      "read": "https://www.vestnesis.lv/ta/id/347689",
+      "units": 9,
+      "verdict": "match_new"
+     },
+     {
+      "id": "73959",
+      "published": false,
+      "read": "https://www.vestnesis.lv/ta/id/73959",
+      "units": 10,
       "verdict": "match_new"
      }
     ],
@@ -110,26 +110,33 @@
     "repo_read": "2026-12-01",
     "source_in_scope": 1759
    },
-   "check_id": "lv-likumi-20261205T050141Z",
-   "commits": null,
+   "check_id": "lv-likumi-20261206T050356Z",
+   "commits": {
+    "count": 2,
+    "from": "f24a8c9e398e3faeac422a4855eb4a4da397d35d",
+    "to": "0140895ef26948b5ee10ac938676cd46778f1931"
+   },
    "corpus": "latvia/national/acts",
    "error": null,
-   "finished": "2026-12-05T05:11:11Z",
+   "finished": "2026-12-06T05:16:17Z",
    "flags": [
     {
-     "detail": "3 of 251 texts differ from the source",
+     "detail": "1 of 251 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
    "gap": 10,
-   "note": "1753 laws held here in 1754 folders (the Satversme is in satversme/ and likumi/latvijas-republikas-satversme/); the newest version held here is of 2026-12-01, taken as the day this repository last read likumi.lv; 40 laws about one named private person (recognition as a citizen, a property or individual-justice law) are not held here, as no law of that kind is: out of scope, not listed (they name private persons); amending laws compared: 215 in force from 2026-06-08 or later; 32 amending laws of laws held here come into force later",
-   "outcome": "no-change",
+   "note": "1753 laws held here in 1754 folders (the Satversme is in satversme/ and likumi/latvijas-republikas-satversme/); the newest version held here is of 2026-12-01, taken as the day this repository last read likumi.lv; 40 laws about one named private person (recognition as a citizen, a property or individual-justice law) are not held here, as no law of that kind is: out of scope, not listed (they name private persons); amending laws compared: 215 in force from 2026-06-09 or later; 32 amending laws of laws held here come into force later",
+   "outcome": "changed",
    "published": {
     "added": [],
-    "changed": [],
+    "changed": [
+     "305818",
+     "334345"
+    ],
     "removed": []
    },
-   "requests": 302,
+   "requests": 306,
    "runner": "lawwatch latvia (b885292787)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -139,31 +146,29 @@
    },
    "snapshot": "2026-11-27",
    "source": "likumi",
-   "started": "2026-12-05T05:01:41Z",
+   "started": "2026-12-06T05:03:56Z",
    "unexplained": 0,
    "update": {
     "added": 0,
-    "changed": 0,
-    "commits": 0,
+    "changed": 2,
+    "commits": 2,
     "kept": 0,
     "no_new_version": 4,
-    "read": 4
+    "read": 6
    },
    "verify": {
     "cycle_days": 7,
     "examples": [
-     "305818 (likumi/ierocu-aprites-likums): 1 unit(s) differ, e.g. pants-071; likumi.lv shows version 2026-12-01, the newest here is 2026-10-21",
-     "334345 (likumi/elektronisko-sakaru-likums): 6 unit(s) differ, e.g. pants-001, pants-099-1, pants-099-2, pants-108; likumi.lv shows version 2026-12-01, the newest here is 2026-11-18",
-     "370622 (likumi/imigracijas-likums): 1 unit(s) differ, e.g. parejas-noteikumi-003; the same version (2026-09-15)"
+     "37967 (likumi/augstskolu-likums): 6 unit(s) differ, e.g. pants-027, pants-032, pants-036, pants-037; likumi.lv shows version 2026-12-01, the newest here is 2026-09-01"
     ],
     "laws_held": 1753,
     "method": "a rotating sweep, a seventh of the held laws a check: each law's own likumi.lv page (likumi.lv/ta/id/<id>, the version in force today) read with the builder's reader (likumi.py as the runner set it up) against the law's folder at the tip, unit for unit as the runner's own check compares them, spacing aside (the builder's rule: spacing alone is never a change); units the page shows with a note putting them in force after today are not compared",
     "ok": false,
     "swept": 251,
-    "units_checked": 5858,
+    "units_checked": 8573,
     "unread": 0,
     "versions_checked": 251,
-    "versions_differ": 3
+    "versions_differ": 1
    }
   },
   "saeima-data|latvia/national/acts": {
@@ -182,15 +187,15 @@
     "repo": 2039,
     "source_in_scope": 2040
    },
-   "check_id": "lv-saeima-data-20261205T051111Z",
+   "check_id": "lv-saeima-data-20261206T051618Z",
    "commits": null,
    "corpus": "latvia/national/acts",
    "error": null,
-   "finished": "2026-12-05T05:11:26Z",
+   "finished": "2026-12-06T05:16:35Z",
    "flags": [],
    "gap": 1,
    "note": "the dataset lists 2769 files; 727 hold no record (an empty sitting file: no votes, agenda or debate; 0 read this check to see it) and are not counted; files here as of the newest read, created 2026-12-03; 2 files are listed twice (the same name and hash as a file held here): the copy is not counted",
-   "outcome": "changed",
+   "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
@@ -200,17 +205,13 @@
    "runner": "lawwatch latvia (b885292787)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "15.saeimas-2026.gada-rudens-sesija-10-deb",
-     "15.saeimas-2026.gada-rudens-sesija-10-dkp",
-     "15.saeimas-2026.gada-rudens-sesija-10-vote"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
    "snapshot": "2026-12-05",
    "source": "saeima-data",
-   "started": "2026-12-05T05:11:11Z",
+   "started": "2026-12-06T05:16:18Z",
    "unexplained": 0,
    "update": {
     "commits": 0,
