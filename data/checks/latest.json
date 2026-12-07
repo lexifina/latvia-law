@@ -1,25 +1,40 @@
 {
- "generated": "2026-12-07T05:11:55Z",
+ "generated": "2026-12-07T08:01:45Z",
  "latest": {
   "eu-nim|latvia/national/acts": {
-   "attempt": 1,
+   "attempt": 2,
    "audit": null,
-   "census": {},
-   "check_id": "lv-eu-nim-20261207T051038Z",
+   "census": {
+    "current": 5827,
+    "gone": 0,
+    "held": 5827,
+    "newest_at_source": "202608599",
+    "newest_in_repo": "202608317",
+    "pending": 0,
+    "records_as_of": "2026-11-17",
+    "repo": 5827,
+    "source_in_scope": 5833
+   },
+   "check_id": "lv-eu-nim-20261207T080134Z",
    "commits": null,
    "corpus": "latvia/national/acts",
-   "error": "SourceError: HTTP 504 for https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%0APREFIX+cmr%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%2Fcmr%23%3E%0ASELECT+%3Fw+%3Fid+%3Fnotified+%3Fmodified+%3Fforce+%3Fdoc",
-   "finished": "2026-12-07T05:11:54Z",
-   "flags": [],
-   "gap": 0,
-   "note": null,
-   "outcome": "source-error",
+   "error": null,
+   "finished": "2026-12-07T08:01:44Z",
+   "flags": [
+    {
+     "detail": "3 items new or changed at the source over 7 days ago are not here yet",
+     "flag": "publish-lag"
+    }
+   ],
+   "gap": 6,
+   "note": "records here as of 2026-11-17 (the EU's record of each measure; its text is on likumi.lv)",
+   "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 4,
+   "requests": 1,
    "runner": "lawwatch latvia (b885292787)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -27,9 +42,9 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": null,
+   "snapshot": "2026-11-27",
    "source": "eu-nim",
-   "started": "2026-12-07T05:10:38Z",
+   "started": "2026-12-07T08:01:34Z",
    "unexplained": 0,
    "verify": null
   },
