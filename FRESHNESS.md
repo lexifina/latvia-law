@@ -8,20 +8,20 @@ Kā global-law mēra katras valsts aktualitāti: [global-law FRESHNESS.md](https
 
 ### likumi.lv ("Latvijas Vēstnesis"): konsolidētie likumi · `latvia/national/acts`
 
-- Oficiālais avots pēdējoreiz nolasīts un katrs šeit esošais akts ar to salīdzināts: **2026-12-07 05:10 UTC**.
+- Oficiālais avots pēdējoreiz nolasīts un katrs šeit esošais akts ar to salīdzināts: **2026-12-08 05:09 UTC**.
 - Šeit esošie akti: 1 753; aktuāli avotā: 1 753; avotā grozīti kopš šeit esošās redakcijas: 0; avotā vairs nav: 0.
 - Šajā nolasīšanā salīdzināti ar avotu: 251 no 1 753 šeit esošajiem aktiem; pārējie šajā nolasīšanā netika salīdzināti (sk. pārbaudes piezīmi).
 - Nepublicēti: 10 (stāsies spēkā vēlāk: 6, aizturēts pārbaudē: 4); bez iemesla: 0.
 
 ### data.gov.lv: Saeimas sēdes (balsojumi, darba kārtības, debates) · `latvia/national/acts`
 
-- Oficiālais avots pēdējoreiz nolasīts un katrs šeit esošais akts ar to salīdzināts: **2026-12-07 05:10 UTC**.
+- Oficiālais avots pēdējoreiz nolasīts un katrs šeit esošais akts ar to salīdzināts: **2026-12-08 05:10 UTC**.
 - Šeit esošie akti: 2 039; aktuāli avotā: 2 039; avotā grozīti kopš šeit esošās redakcijas: 0; avotā vairs nav: 0.
 - Nepublicēti: 1 (aizturēts pārbaudē: 1); bez iemesla: 0.
 
 ### ES Publikāciju birojs (Latvijas pasākumi ES direktīvu pārņemšanai) · `latvia/national/acts`
 
-- Oficiālais avots pēdējoreiz nolasīts un katrs šeit esošais akts ar to salīdzināts: **2026-12-07 08:01 UTC**.
+- Oficiālais avots pēdējoreiz nolasīts un katrs šeit esošais akts ar to salīdzināts: **2026-12-08 05:10 UTC**.
 - Šeit esošie akti: 5 827; aktuāli avotā: 5 827; avotā grozīti kopš šeit esošās redakcijas: 0; avotā vairs nav: 0.
 - Nepublicēti: 6 (aizturēts pārbaudē: 3, jauns avotā, šeit vēl nav publicēts: 3); bez iemesla: 0.
 
