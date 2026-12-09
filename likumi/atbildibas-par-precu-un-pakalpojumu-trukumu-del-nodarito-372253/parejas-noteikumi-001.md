@@ -1,0 +1,1 @@
+1. Ar šā likuma spēkā stāšanos spēku zaudē likums "Par atbildību par preces un pakalpojuma trūkumiem" (Latvijas Republikas Saeimas un Ministru Kabineta Ziņotājs, 2000, 14. nr.; 2004, 10. nr.; Latvijas Vēstnesis 2013, 188. nr.).

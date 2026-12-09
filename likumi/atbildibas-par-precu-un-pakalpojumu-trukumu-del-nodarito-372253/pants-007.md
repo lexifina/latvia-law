@@ -1,0 +1,5 @@
+7. pants. Prasības celšanas termiņi
+(1) Prasība par kaitējuma atlīdzināšanu ceļama triju gadu laikā no dienas, kad cietusī persona ir uzzinājusi vai, ņemot vērā lietas apstākļus, ir pamats uzskatīt, ka tai vajadzēja uzzināt par preces vai pakalpojuma trūkumu, radīto kaitējumu un atbildīgā saimnieciskās darbības veicēja vai pakalpojuma sniedzēja identitāti.
+(2) Noilguma tecējumam un pārtraukumam piemērojami Civillikuma noteikumi.
+(3) Saimnieciskās darbības veicēja vai pakalpojuma sniedzēja atbildība par šajā likumā paredzēto kaitējumu izbeidzas, kad pagājuši 10 gadi no dienas, kad prece tika laista tirgū vai nodota ekspluatācijā, pēc būtiskas modifikācijas tika darīta pieejama tirgū vai nodota ekspluatācijā vai tika sniegts pakalpojums, kura dēļ radās kaitējums.
+(4) Ja kaitējuma ārējā izpausme atklājas tikai laika gaitā un šā panta trešajā daļā noteiktais saimnieciskās darbības veicēja vai pakalpojuma sniedzēja atbildības izbeigšanās termiņš ir iestājies pirms tam, kad cietusī persona spējusi īstenot savas tiesības uz aizsardzību, šā panta trešajā daļā noteiktā 10 gadu termiņa vietā piemēro 25 gadu termiņu.

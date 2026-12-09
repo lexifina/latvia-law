@@ -1,0 +1,1 @@
+Likumā iekļautas normas, kas izriet no Eiropas Parlamenta un Padomes 2024. gada 23. oktobra direktīvas (ES) 2024/2853 par atbildību par defektīviem produktiem un Padomes direktīvas 85/374/EEK atcelšanu.
