@@ -1,0 +1,7 @@
+13. pants. Vairāku saimnieciskās darbības veicēju atbildība
+(1) Ja par vienu un to pašu kaitējumu atbilstoši šim likumam ir atbildīgi vismaz divi saimnieciskās darbības veicēji, tie atbild solidāri.
+(2) Ražotājam, kas precē integrē programmatūru kā tās sastāvdaļu, nav tiesību celt regresa prasību pret tādas defektīvas programmatūras sastāvdaļas ražotāju, kura radījusi kaitējumu, ja ir izpildījušies abi šādi nosacījumi:
+1) brīdī, kad attiecīgā defektīvā programmatūras sastāvdaļa tika laista tirgū, tās ražotājs bija mikrouzņēmums vai mazais uzņēmums;
+2) ražotājs, kas defektīvo programmatūras sastāvdaļu integrējis precē, ir līgumiski vienojies ar defektīvās programmatūras sastāvdaļas ražotāju par atteikšanos no šīm tiesībām.
+(3) Atbildīgais saimnieciskās darbības veicējs un pakalpojuma sniedzējs ir atbildīgs arī par kaitējumu, kas radies gan preces vai sniegtā pakalpojuma trūkuma dēļ, gan arī kādas trešās personas darbības dēļ. Šādā gadījumā saimnieciskās darbības veicējam vai pakalpojuma sniedzējam ir tiesības celt regresa prasību pret šo trešo personu tiktāl, ciktāl tās rīcība ir izraisījusi vai palielinājusi kaitējumu.
+(4) Ja par vienu un to pašu kaitējumu ir atbildīgi vairāki saimnieciskās darbības veicēji vai pakalpojumu sniedzēji, tad saimnieciskās darbības veicējam, kas sedzis cietušās personas zaudējumus, ir tiesības izmantot tiesiskās aizsardzības līdzekļus pret citiem atbildīgajiem saimnieciskās darbības veicējiem vai pakalpojumu sniedzējiem.

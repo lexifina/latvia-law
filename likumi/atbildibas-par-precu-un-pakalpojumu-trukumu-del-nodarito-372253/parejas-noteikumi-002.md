@@ -1,0 +1,1 @@
+2. Attiecībā uz precēm, kas laistas tirgū vai nodotas ekspluatācijā pirms 2026. gada 9. decembra, kā arī pakalpojumiem, kas sniegti pirms minētā datuma, piemēro likumu "Par atbildību par preces un pakalpojuma trūkumiem" redakcijā, kas bija spēkā līdz 2026. gada 8. decembrim.

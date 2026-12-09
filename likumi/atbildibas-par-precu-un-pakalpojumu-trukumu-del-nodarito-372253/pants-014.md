@@ -1,0 +1,6 @@
+14. pants. Pierādījumu atklāšana
+(1) Ja prasītājs tiesā ir norādījis faktus un iesniedzis pierādījumus sava prasījuma pamatošanai, lietās par preces vai pakalpojuma trūkumu dēļ radītā kaitējuma atlīdzinājumu tiesa pēc prasītāja motivēta lūguma var uzlikt atbildētājam pienākumu atklāt tā rīcībā esošus pierādījumus, kas nepieciešami lietas izskatīšanai.
+(2) Ja atbildētājs ir norādījis faktus un iesniedzis pierādījumus savu argumentu pamatošanai, tiesa pēc atbildētāja motivēta lūguma var uzlikt prasītājam pienākumu atklāt tā rīcībā esošus pierādījumus.
+(3) Tiesa, nosakot atklājamo pierādījumu apjomu, ņem vērā nepieciešamību, samērīgumu un visu pušu leģitīmās intereses.
+(4) Ja no atbildētāja tiek prasīts atklāt komercnoslēpumu vai iespējamu komercnoslēpumu, tiesa pēc attiecīgās puses pamatota pieprasījuma vai pēc savas iniciatīvas var veikt pasākumus, kas vajadzīgi, lai saglabātu minētās informācijas konfidencialitāti tiesvedības laikā vai pēc tās.
+(5) Gadījumā, kad no puses tiek prasīts atklāt pierādījumus, tiesa pēc pretējās puses motivēta lūguma, ja tiesa uzskata, ka tas ir lietderīgi un atbilstoši un šāda pierādījumu sniegšana ir samērīga pierādījumus sniedzošās puses izmaksām un pūlēm, drīkst pieprasīt, lai pierādījumi tiek iesniegti viegli pieejamā un viegli saprotamā veidā.
