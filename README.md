@@ -84,7 +84,7 @@ Katrs grozījums tiek attiecināts uz likumu, kas to izdarīja, kā to attiecīg
 
 Sk. [`LICENSE`](LICENSE). Latvijā autortiesības neattiecas uz normatīvajiem aktiem, administratīvajiem aktiem un citiem valsts institūciju pieņemtiem dokumentiem (Autortiesību likuma 6. pants), un katrs šeit iekļautais tiesību teksts ir šāds akts vai dokuments. Izkārtojums, tabulas, revīziju ziņojumi un rīki ir Lexifina darbs, un uz tiem attiecas CC BY 4.0 licence.
 
-Neviens MI modelis nav rakstījis, tulkojis vai mainījis juridisko tekstu; skriptus uzrakstīja MI modelis Claude Opus 5.5 (sk. [`REPRODUCE.md`](REPRODUCE.md)).
+Neviens MI modelis nav rakstījis, tulkojis vai mainījis juridisko tekstu; skriptus uzrakstīja MI modelis (sk. [`REPRODUCE.md`](REPRODUCE.md)).
 
 Šis ir angļu versijas ([README.en.md](README.en.md)) tulkojums; ja tās atšķiras, noteicošā ir angļu versija.
 

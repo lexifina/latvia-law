@@ -84,7 +84,7 @@ Each change is credited to the law that made it, as likumi.lv's note for that da
 
 See [`LICENSE`](LICENSE). In Latvia copyright does not apply to normative acts, administrative acts and other documents adopted by state institutions (Autortiesību likums, art. 6), and every legal text here is one. The arrangement, tables, commit messages and tools are by Lexifina, under CC BY 4.0.
 
-No AI model wrote, translated or changed legal text; the scripts were written by an AI model, Claude Opus 5.5 (see [`REPRODUCE.md`](REPRODUCE.md)).
+No AI model wrote, translated or changed legal text; the scripts were written by an AI model (see [`REPRODUCE.md`](REPRODUCE.md)).
 
 ## Visualisations
 
