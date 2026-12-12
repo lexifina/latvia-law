@@ -8,21 +8,21 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### likumi.lv (Latvijas Vēstnesis): consolidated laws · `latvia/national/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-11 05:10 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-12 05:09 UTC**.
 - Acts held here: 1 754; current at the source: 1 754; changed at the source since the version held here: 0; no longer at the source: 0.
 - Compared with the source in this read: 251 of the 1 754 acts held here; the others were not compared in this read (see the check's note).
 - Not published: 10 (held by a check: 5, in force later: 5); with no reason: 0.
 
 ### data.gov.lv: the Saeima's sittings (votes, agendas, debates) · `latvia/national/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-11 05:10 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-12 05:10 UTC**.
 - Acts held here: 2 039; current at the source: 2 039; changed at the source since the version held here: 0; no longer at the source: 0.
 - Not published: 1 (held by a check: 1); with no reason: 0.
 
 ### EU Publications Office (Latvia's measures transposing EU directives) · `latvia/national/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-11 05:10 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-12 05:10 UTC**.
 - Acts held here: 5 827; current at the source: 5 827; changed at the source since the version held here: 0; no longer at the source: 0.
-- Not published: 6 (held by a check: 3, new at the source, not published here yet: 3); with no reason: 0.
+- Not published: 21 (held by a check: 3, new at the source, not published here yet: 18); with no reason: 0.
 
 In detail: [monitoring/](monitoring/README.en.md). For programs: [data/checks/latest.json](data/checks/latest.json).
