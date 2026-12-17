@@ -1,0 +1,40 @@
+{
+ "ieraksta_veids": "Saeimas sēdes balsojums",
+ "saeima": 15,
+ "sesija": "2026.gada rudens sesija",
+ "sede": 13,
+ "datums": "2026-12-17",
+ "ieraksts": {
+  "dkp_id": "5bbd00d9-7567-45ed-a822-43a501a05636",
+  "lastmodtime": "\"AAAAAAK0wKA=\"",
+  "dk_status": "6",
+  "VOTEISHIDDEN": "0",
+  "VOTEISCANDIDATE": "0",
+  "VOTEWITHSIGNS": "0",
+  "NAME": "Andrejs#Ivars#Nellija#Mārtiņš#Leontijs#Edvīns#Karīna#Māris#Jevgēnija#Rūdolfs#Līga#Andrejs#Roberts#Antoņina#Inga#Edvards#Atis#Anete#Natālija#Mārtiņš#Jānis#Juris#Ināra#Aleksejs#Raimonds#Aleksandrs#Agnese#Inga#Lauris#Raimonds#Māris#Viktorija#Linda#Andrejs#Juris#Jānis#Uģis#Andis#Valdis#Ilmārs#Luīze#Gita#Rolands#Pēteris#Ģirts#Dagnis#Aivars#Edmunds#Jūlija#Raivis#Aiva#Ainārs#Andrejs#Liene#Dāvis#Edgars#Ļubova#Renārs#Edmunds#Andris#Maija#Eduards#Jana#Jānis#Selma Teodora#Inese#Baiba#Jūlija#Vjačeslavs#Andrejs#Andris#Ainars#Mārtiņš#Karina#Dana#Jekaterina#Inna#Jurģis#Jānis#Valdis#Jānis#Jānis#Andris#Mairita#Regīna#Krista#Māris#Māris",
+  "SURNAME": "Klementjevs#Āboliņš#Kleinberga#Brencis#Morozs#Šnore#Miķelsone#Dadzis#Šafraneka#Brēmanis#Meņģelsone#Jakovļevs#Žemaitis#Ņenaševa#Bērziņa#Smiltēns#Švinka#Biķe#Ābola#Prīsis#Liepiņš#Lazdiņš#Mūrniece#Mackevičs#Bergmanis#Bartaševičs#Kupača#Priede#Gruntmanis#Vējonis#Kučinskis#Pleškāne#Matisone#Judins#Viļums#Grasbergs#Mitrevics#Caunītis#Kārkliņš#Luksts#Utāne#Plaude#Keišs#Dimants#Lapiņš#Straubergs#Kraps#Jurēvics#Stepaņenko#Kalējs#Vīksna#Šlesers#Svilāns#Apine#Melnalksnis#Dārznieks#Švecova#Putniņš#Zivtiņš#Sprūds#Armaņeva#Zivtiņš#Simanovska#Vitenbergs#Levrence#Lībiņa-Egnere#Atmane#Sohina#Stepaņenko#Pagors#Šuvajevs#Latkovskis#Hiršs#Sprūde#Šlesere#Ivanova#Djeri#Klotiņš#Urtāns#Kotāns#Džeriņš#Stērninieks#Skride#Lūse#Ločmele#Burāne#Trušelis#Ozoliņš",
+  "VOTEDEPSUFFIX": "#######################################################################################",
+  "FRACTION": "LPV#NA#AS#AS#SV/AJ#NA#AS#AS#LPV#SV/AJ#AS#SV/AJ#LPV#PRO#JV#AS#PRO#AS#SV/AJ#AS#AS#AS#NA#LPV#AS#LPV#AS#AS#AS#AS#AS#LPV#AS#JV#AS#NA#NA#AS#AS#AS#AS#SV/AJ#NA#AS#NA#AS#LPV#JV#SV/AJ#AS#AS#LPV#AS#AS#AS#SV/AJ#SV/AJ#AS#LPV#PRO#LPV#LPV#PRO#NA#PRO#JV#AS#SV/AJ#SV/AJ#SV/AJ#PRO#JV#PRO#SV/AJ#LPV#LPV#SV/AJ#NA#AS#AS#AS#AS#AS#PRO#LPV#PRO#AS#AS",
+  "RESULT": "Nebalsoja#Nebalsoja#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par",
+  "CANDIDATENAMES": "",
+  "CANDIDATERESULT": "",
+  "VOTESTATUS": "4",
+  "VOTETIMESTAMP": "17.12.2026 23:36:55",
+  "VOTEMOTIVE": "Par Latvijas Republikas valdības un Pakistānas Islāma Republikas valdības konvenciju par nodokļu dubultās uzlikšanas attiecībā uz ienākuma nodokļiem, ļaunprātīgas izvairīšanās no nodokļu maksāšanas un nodokļu nemaksāšanas ... (98/Lp15), 1.lasījums",
+  "VOTING_ID": "11034e8e-0ab0-429d-980e-8e73805fff8d",
+  "VOTERESULT_ABSTAIN": "0",
+  "VOTERESULT_AGAINST": "0",
+  "VOTERESULT_FOR": "86",
+  "VOTERESULT_REGISTERED": "88",
+  "VOTE_NUMBER": "155",
+  "VOTE_COMMENT": ""
+ },
+ "avots": {
+  "datu_kopa": "https://data.gov.lv/dati/lv/dataset/saeimas-sedes",
+  "fails": "15.Saeimas 2026.gada rudens sesija-13-vote",
+  "url": "https://data.gov.lv/dati/dataset/4f854a14-8861-449d-bb2a-832113734711/resource/58de6d85-9a39-4eb9-86c3-2ed0a18b5987/download/15.saeimas-2026.gada-rudens-sesija-13-vote.xml",
+  "sha256": "1bf20dbb682b1b9e2bad98ead458c5aa4f9349d4b858f8e2f42028bab1208ae8",
+  "licence": "CC0-1.0 (data.gov.lv)",
+  "izdevejs": "Latvijas Republikas Saeima"
+ }
+}
