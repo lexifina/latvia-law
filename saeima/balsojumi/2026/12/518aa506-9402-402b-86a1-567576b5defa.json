@@ -1,0 +1,40 @@
+{
+ "ieraksta_veids": "Saeimas sēdes balsojums",
+ "saeima": 15,
+ "sesija": "2026.gada rudens sesija",
+ "sede": 13,
+ "datums": "2026-12-17",
+ "ieraksts": {
+  "dkp_id": "8f051399-bbe4-4807-8558-e8f5b2f76c3e",
+  "lastmodtime": "\"AAAAAAKzBuk=\"",
+  "dk_status": "6",
+  "VOTEISHIDDEN": "0",
+  "VOTEISCANDIDATE": "0",
+  "VOTEWITHSIGNS": "0",
+  "NAME": "Mairita#Regīna#Krista#Andris#Mārtiņš#Dana#Jekaterina#Selma Teodora#Vjačeslavs#Edmunds#Maija#Eduards#Jana#Renārs#Aivars#Jūlija#Ainārs#Andrejs#Viktorija#Aleksandrs#Roberts#Antoņina#Jevgēnija#Rūdolfs#Leontijs#Inna#Karina#Jūlija#Andrejs#Edgars#Ļubova#Gita#Natālija#Andrejs#Nellija#Mārtiņš#Karīna#Māris#Andris#Māris#Edvards#Inga#Anete#Mārtiņš#Jānis#Juris#Līga#Raimonds#Māris#Linda#Ināra#Raimonds#Agnese#Uģis#Andis#Valdis#Ilmārs#Ivars#Lauris#Luīze#Pēteris#Ģirts#Dagnis#Juris#Jānis#Baiba#Andrejs#Liene#Dāvis#Raivis#Aiva#Māris#Jurģis#Jānis#Valdis#Jānis#Jānis",
+  "SURNAME": "Lūse#Ločmele#Burāne#Šuvajevs#Hiršs#Šlesere#Ivanova#Levrence#Stepaņenko#Zivtiņš#Armaņeva#Zivtiņš#Simanovska#Putniņš#Kraps#Stepaņenko#Šlesers#Klementjevs#Pleškāne#Bartaševičs#Žemaitis#Ņenaševa#Šafraneka#Brēmanis#Morozs#Djeri#Sprūde#Sohina#Pagors#Dārznieks#Švecova#Plaude#Ābola#Jakovļevs#Kleinberga#Brencis#Miķelsone#Dadzis#Skride#Trušelis#Smiltēns#Priede#Biķe#Prīsis#Liepiņš#Lazdiņš#Meņģelsone#Vējonis#Kučinskis#Matisone#Mūrniece#Bergmanis#Kupača#Mitrevics#Caunītis#Kārkliņš#Luksts#Āboliņš#Gruntmanis#Utāne#Dimants#Lapiņš#Straubergs#Viļums#Grasbergs#Atmane#Svilāns#Apine#Melnalksnis#Kalējs#Vīksna#Ozoliņš#Klotiņš#Urtāns#Kotāns#Džeriņš#Stērninieks",
+  "VOTEDEPSUFFIX": "############################################################################",
+  "FRACTION": "PRO#LPV#PRO#PRO#PRO#LPV#LPV#PRO#SV/AJ#LPV#LPV#LPV#PRO#AS#LPV#SV/AJ#LPV#LPV#LPV#LPV#LPV#PRO#LPV#SV/AJ#SV/AJ#SV/AJ#SV/AJ#SV/AJ#SV/AJ#SV/AJ#SV/AJ#SV/AJ#SV/AJ#SV/AJ#AS#AS#AS#AS#AS#AS#AS#AS#AS#AS#AS#AS#AS#AS#AS#AS#NA#AS#AS#NA#AS#AS#AS#NA#AS#AS#AS#NA#AS#AS#NA#AS#AS#AS#AS#AS#AS#AS#NA#AS#AS#AS#AS",
+  "RESULT": "Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Nebalsoja#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Pret#Pret#Pret#Pret#Pret#Pret#Pret#Pret#Pret#Pret#Pret#Pret#Pret#Pret#Pret#Pret#Pret#Pret#Pret#Pret#Pret#Pret#Pret#Pret#Pret#Pret#Pret#Pret#Pret#Pret#Pret#Pret#Pret#Pret#Pret#Pret#Pret#Pret#Pret#Pret#Pret#Pret#Pret",
+  "CANDIDATENAMES": "",
+  "CANDIDATERESULT": "",
+  "VOTESTATUS": "4",
+  "VOTETIMESTAMP": "17.12.2026 22:24:13",
+  "VOTEMOTIVE": "Par priekšlikumu Nr.25. Grozījumi Dabas resursu nodokļa likumā (5/Lp15), 2.lasījums, steidzams",
+  "VOTING_ID": "518aa506-9402-402b-86a1-567576b5defa",
+  "VOTERESULT_ABSTAIN": "0",
+  "VOTERESULT_AGAINST": "43",
+  "VOTERESULT_FOR": "10",
+  "VOTERESULT_REGISTERED": "77",
+  "VOTE_NUMBER": "110",
+  "VOTE_COMMENT": ""
+ },
+ "avots": {
+  "datu_kopa": "https://data.gov.lv/dati/lv/dataset/saeimas-sedes",
+  "fails": "15.Saeimas 2026.gada rudens sesija-13-vote",
+  "url": "https://data.gov.lv/dati/dataset/4f854a14-8861-449d-bb2a-832113734711/resource/58de6d85-9a39-4eb9-86c3-2ed0a18b5987/download/15.saeimas-2026.gada-rudens-sesija-13-vote.xml",
+  "sha256": "1bf20dbb682b1b9e2bad98ead458c5aa4f9349d4b858f8e2f42028bab1208ae8",
+  "licence": "CC0-1.0 (data.gov.lv)",
+  "izdevejs": "Latvijas Republikas Saeima"
+ }
+}
