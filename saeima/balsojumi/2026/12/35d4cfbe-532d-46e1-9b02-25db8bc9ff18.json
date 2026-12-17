@@ -1,0 +1,40 @@
+{
+ "ieraksta_veids": "Saeimas sēdes balsojums",
+ "saeima": 15,
+ "sesija": "2026.gada rudens sesija",
+ "sede": 13,
+ "datums": "2026-12-17",
+ "ieraksts": {
+  "dkp_id": "40a116fc-5492-49d7-8b09-24930f4ee47b",
+  "lastmodtime": "\"AAAAAAK0q5s=\"",
+  "dk_status": "6",
+  "VOTEISHIDDEN": "0",
+  "VOTEISCANDIDATE": "0",
+  "VOTEWITHSIGNS": "0",
+  "NAME": "Jānis#Edmunds#Andrejs#Nellija#Mārtiņš#Leontijs#Edvīns#Karīna#Māris#Rūdolfs#Andrejs#Roberts#Antoņina#Inga#Edvards#Jevgēnija#Anete#Natālija#Mārtiņš#Jānis#Juris#Līga#Aleksejs#Raimonds#Aleksandrs#Agnese#Inga#Atis#Raimonds#Māris#Viktorija#Linda#Andrejs#Ināra#Uģis#Andis#Valdis#Ilmārs#Ivars#Lauris#Rolands#Pēteris#Ģirts#Dagnis#Juris#Jānis#Jūlija#Raivis#Aiva#Ainārs#Luīze#Gita#Liene#Dāvis#Edgars#Ļubova#Renārs#Aivars#Edmunds#Andris#Maija#Eduards#Jana#Andrejs#Selma Teodora#Inese#Baiba#Jūlija#Vjačeslavs#Andrejs#Andris#Ainars#Mārtiņš#Karina#Dana#Jekaterina#Inna#Jurģis#Jānis#Valdis#Jānis#Jānis#Andris#Mairita#Regīna#Krista#Māris#Māris",
+  "SURNAME": "Vitenbergs#Jurēvics#Klementjevs#Kleinberga#Brencis#Morozs#Šnore#Miķelsone#Dadzis#Brēmanis#Jakovļevs#Žemaitis#Ņenaševa#Bērziņa#Smiltēns#Šafraneka#Biķe#Ābola#Prīsis#Liepiņš#Lazdiņš#Meņģelsone#Mackevičs#Bergmanis#Bartaševičs#Kupača#Priede#Švinka#Vējonis#Kučinskis#Pleškāne#Matisone#Judins#Mūrniece#Mitrevics#Caunītis#Kārkliņš#Luksts#Āboliņš#Gruntmanis#Keišs#Dimants#Lapiņš#Straubergs#Viļums#Grasbergs#Stepaņenko#Kalējs#Vīksna#Šlesers#Utāne#Plaude#Apine#Melnalksnis#Dārznieks#Švecova#Putniņš#Kraps#Zivtiņš#Sprūds#Armaņeva#Zivtiņš#Simanovska#Svilāns#Levrence#Lībiņa-Egnere#Atmane#Sohina#Stepaņenko#Pagors#Šuvajevs#Latkovskis#Hiršs#Sprūde#Šlesere#Ivanova#Djeri#Klotiņš#Urtāns#Kotāns#Džeriņš#Stērninieks#Skride#Lūse#Ločmele#Burāne#Trušelis#Ozoliņš",
+  "VOTEDEPSUFFIX": "#######################################################################################",
+  "FRACTION": "NA#JV#LPV#AS#AS#SV/AJ#NA#AS#AS#SV/AJ#SV/AJ#LPV#PRO#JV#AS#LPV#AS#SV/AJ#AS#AS#AS#AS#LPV#AS#LPV#AS#AS#PRO#AS#AS#LPV#AS#JV#NA#NA#AS#AS#AS#NA#AS#NA#AS#NA#AS#AS#NA#SV/AJ#AS#AS#LPV#AS#SV/AJ#AS#AS#SV/AJ#SV/AJ#AS#LPV#LPV#PRO#LPV#LPV#PRO#AS#PRO#JV#AS#SV/AJ#SV/AJ#SV/AJ#PRO#JV#PRO#SV/AJ#LPV#LPV#SV/AJ#NA#AS#AS#AS#AS#AS#PRO#LPV#PRO#AS#AS",
+  "RESULT": "Nebalsoja#Nebalsoja#Nebalsoja#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par#Par",
+  "CANDIDATENAMES": "",
+  "CANDIDATERESULT": "",
+  "VOTESTATUS": "4",
+  "VOTETIMESTAMP": "17.12.2026 23:34:27",
+  "VOTEMOTIVE": "Par Partnerības nolīgumu starp Eiropas Savienību un tās dalībvalstīm, no vienas puses, un Āfrikas, Karību jūras reģiona un Klusā okeāna valstu organizācijas dalībvalstīm, no otras puses (Saeimas kārtības ruļļa 39.p. kārtībā) (103/Lp15), 1.lasījums",
+  "VOTING_ID": "35d4cfbe-532d-46e1-9b02-25db8bc9ff18",
+  "VOTERESULT_ABSTAIN": "0",
+  "VOTERESULT_AGAINST": "0",
+  "VOTERESULT_FOR": "85",
+  "VOTERESULT_REGISTERED": "88",
+  "VOTE_NUMBER": "153",
+  "VOTE_COMMENT": ""
+ },
+ "avots": {
+  "datu_kopa": "https://data.gov.lv/dati/lv/dataset/saeimas-sedes",
+  "fails": "15.Saeimas 2026.gada rudens sesija-13-vote",
+  "url": "https://data.gov.lv/dati/dataset/4f854a14-8861-449d-bb2a-832113734711/resource/58de6d85-9a39-4eb9-86c3-2ed0a18b5987/download/15.saeimas-2026.gada-rudens-sesija-13-vote.xml",
+  "sha256": "1bf20dbb682b1b9e2bad98ead458c5aa4f9349d4b858f8e2f42028bab1208ae8",
+  "licence": "CC0-1.0 (data.gov.lv)",
+  "izdevejs": "Latvijas Republikas Saeima"
+ }
+}
