@@ -1,0 +1,1 @@
+113. Šā likuma 72.¹ panta pirmās un trešās daļas noteikumi par drošības rezervju pakalpojuma maksas un nokavējuma naudas samaksu netiek piemēroti no 2027. gada 1. janvāra līdz 2027. gada 28. februārim.
