@@ -1,0 +1,1 @@
+60. Šā likuma pārejas noteikumu 59. punkta 1. apakšpunktā minētais bāzes mēnešalgas apmērs piemērojams tiesnešiem un prokuroriem laikposmā no 2027. gada 1. janvāra līdz dienai, kad stājas spēkā likums "Par valsts budžetu 2027. gadam un budžeta ietvaru 2027., 2028., 2029. un 2030. gadam".
