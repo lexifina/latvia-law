@@ -1,4 +1,4 @@
-5. Grozījumi šā likuma 2. pielikuma 1. punktā attiecībā uz nodevas likmi transportlīdzekļiem ar pilnu masu no 3001 kilograma līdz 3500 kilogramiem piemērojami no 2027. gada 1. janvāra. Līdz 2026. gada 31. decembrim transportlīdzekļiem ar pilnu masu no 3001 kilograma līdz 3500 kilogramiem piemērojamas šādas likmes:
+5. Grozījumi šā likuma 2. pielikuma 1. punktā attiecībā uz nodevas likmi transportlīdzekļiem ar pilnu masu no 3001 kilograma līdz 3500 kilogramiem piemērojami no 2027. gada 1. jūlija. Līdz 2027. gada 30. jūnijam transportlīdzekļiem ar pilnu masu no 3001 kilograma līdz 3500 kilogramiem piemērojamas šādas likmes:
 Transportlīdzekļa motora izmešu līmenis
 Nodevas likmes (euro)
 1 dienas likme
