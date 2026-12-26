@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T05:10:00Z",
+ "generated": "2026-12-26T21:10:26Z",
  "latest": {
   "eu-nim|latvia/national/acts": {
    "attempt": 1,
@@ -15,14 +15,14 @@
     "repo": 5827,
     "source_in_scope": 5848
    },
-   "check_id": "lv-eu-nim-20261223T050951Z",
+   "check_id": "lv-eu-nim-20261226T211018Z",
    "commits": null,
    "corpus": "latvia/national/acts",
    "error": null,
-   "finished": "2026-12-23T05:09:59Z",
+   "finished": "2026-12-26T21:10:25Z",
    "flags": [
     {
-     "detail": "3 items new or changed at the source over 7 days ago are not here yet",
+     "detail": "18 items new or changed at the source over 7 days ago are not here yet",
      "flag": "publish-lag"
     }
    ],
@@ -44,7 +44,7 @@
    },
    "snapshot": "2026-12-18",
    "source": "eu-nim",
-   "started": "2026-12-23T05:09:51Z",
+   "started": "2026-12-26T21:10:18Z",
    "unexplained": 0,
    "verify": null
   },
@@ -57,38 +57,38 @@
     "method": "the official gazette \"Latvijas Vēstnesis\" (www.vestnesis.lv/ta/id/<id>, the act as officially published; check, update and verify read likumi.lv's consolidated text): a change published this check, every run of words it put in found in the amending law as published (letters and digits); a new law, and a sampled law held in one version, every unit found in its own publication",
     "rows": [
      {
-      "id": "55428",
-      "published": false,
-      "read": "https://www.vestnesis.lv/ta/id/55428",
-      "units": 8,
+      "commit": "EPLL: 9 provisions (Saeimas 17.12.2026. likums)",
+      "id": "214039",
+      "published": true,
+      "read": "https://www.vestnesis.lv/ta/id/373177",
       "verdict": "match_new"
      },
      {
-      "id": "137891",
-      "published": false,
-      "read": "https://www.vestnesis.lv/ta/id/137891",
-      "units": 4,
+      "commit": "EnL: Pārejas noteikumu 113. punkts (Saeimas 17.12.2026. likums)",
+      "id": "49833",
+      "published": true,
+      "read": "https://www.vestnesis.lv/ta/id/373180",
       "verdict": "match_new"
      },
      {
-      "id": "109250",
-      "published": false,
-      "read": "https://www.vestnesis.lv/ta/id/109250",
-      "units": 8,
+      "commit": "VPIADAL: 3 provisions (Saeimas 17.12.2026. likums)",
+      "id": "202273",
+      "published": true,
+      "read": "https://www.vestnesis.lv/ta/id/373182",
       "verdict": "match_new"
      },
      {
-      "id": "52762",
-      "published": false,
-      "read": "https://www.vestnesis.lv/ta/id/52762",
-      "units": 8,
+      "commit": "UCAL: 7.1. pants, 12. pants, 13.4. pants (Saeimas 17.12.2026. likums)",
+      "id": "330546",
+      "published": true,
+      "read": "https://www.vestnesis.lv/ta/id/373183",
       "verdict": "match_new"
      },
      {
-      "id": "41733",
-      "published": false,
-      "read": "https://www.vestnesis.lv/ta/id/41733",
-      "units": 15,
+      "commit": "ALNL: Pārejas noteikumu 5. punkts (Saeimas 18.12.2026. likums)",
+      "id": "185656",
+      "published": true,
+      "read": "https://www.vestnesis.lv/ta/id/373175",
       "verdict": "match_new"
      }
     ],
@@ -96,7 +96,7 @@
     "unread": 0
    },
    "census": {
-    "amending_in_force_later": 42,
+    "amending_in_force_later": 37,
     "amending_laws_read": 219,
     "checked": 251,
     "current": 1754,
@@ -110,68 +110,61 @@
     "repo_read": "2026-12-09",
     "source_in_scope": 1758
    },
-   "check_id": "lv-likumi-20261223T050137Z",
-   "commits": null,
+   "check_id": "lv-likumi-20261226T205751Z",
+   "commits": {
+    "count": 5,
+    "from": "5f1480b8a429a1c89a6bddd89bfc2dfe716c63b4",
+    "to": "6969ef765c02243f71f57803d5dddbbcb7bf1fe5"
+   },
    "corpus": "latvia/national/acts",
    "error": null,
-   "finished": "2026-12-23T05:09:45Z",
-   "flags": [
-    {
-     "detail": "1 of 251 texts differ from the source",
-     "flag": "verify-differ"
-    }
-   ],
+   "finished": "2026-12-26T21:10:08Z",
+   "flags": [],
    "gap": 10,
-   "note": "1754 laws held here in 1755 folders (the Satversme is in satversme/ and likumi/latvijas-republikas-satversme/); the newest version held here is of 2026-12-09, taken as the day this repository last read likumi.lv; 40 laws about one named private person (recognition as a citizen, a property or individual-justice law) are not held here, as no law of that kind is: out of scope, not listed (they name private persons); amending laws compared: 219 in force from 2026-06-26 or later; 42 amending laws of laws held here come into force later",
+   "note": "1754 laws held here in 1755 folders (the Satversme is in satversme/ and likumi/latvijas-republikas-satversme/); the newest version held here is of 2026-12-09, taken as the day this repository last read likumi.lv; 40 laws about one named private person (recognition as a citizen, a property or individual-justice law) are not held here, as no law of that kind is: out of scope, not listed (they name private persons); amending laws compared: 219 in force from 2026-06-29 or later; 37 amending laws of laws held here come into force later",
    "outcome": "changed",
    "published": {
     "added": [],
-    "changed": [],
+    "changed": [
+     "185656",
+     "202273",
+     "214039",
+     "330546",
+     "49833"
+    ],
     "removed": []
    },
-   "requests": 304,
+   "requests": 308,
    "runner": "lawwatch latvia (b885292787)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
-    "changed": [
-     "49833",
-     "57659",
-     "75530",
-     "124707",
-     "185656",
-     "202273",
-     "214039",
-     "269907",
-     "330546"
-    ],
+    "changed": [],
     "removed": []
    },
    "snapshot": "2026-12-23",
    "source": "likumi",
-   "started": "2026-12-23T05:01:37Z",
+   "started": "2026-12-26T20:57:51Z",
    "unexplained": 0,
    "update": {
     "added": 0,
-    "changed": 0,
-    "commits": 0,
+    "changed": 5,
+    "commits": 5,
     "kept": 1,
     "no_new_version": 4,
-    "read": 5
+    "read": 10
    },
    "verify": {
     "cycle_days": 7,
-    "examples": [
-     "90222 (likumi/civillikums-otra-dala-mantojuma-tiesibas): 1 unit(s) differ, e.g. pants-716; the same version (2026-11-11)"
-    ],
+    "examples": [],
     "laws_held": 1754,
     "method": "a rotating sweep, a seventh of the held laws a check: each law's own likumi.lv page (likumi.lv/ta/id/<id>, the version in force today) read with the builder's reader (likumi.py as the runner set it up) against the law's folder at the tip, unit for unit as the runner's own check compares them, spacing aside (the builder's rule: spacing alone is never a change); units the page shows with a note putting them in force after today are not compared",
-    "ok": false,
+    "ok": true,
     "swept": 251,
-    "units_checked": 10441,
+    "units_checked": 9448,
     "unread": 0,
     "versions_checked": 251,
-    "versions_differ": 1
+    "versions_differ": 0
    }
   },
   "saeima-data|latvia/national/acts": {
@@ -190,11 +183,11 @@
     "repo": 2043,
     "source_in_scope": 2044
    },
-   "check_id": "lv-saeima-data-20261223T050945Z",
+   "check_id": "lv-saeima-data-20261226T211008Z",
    "commits": null,
    "corpus": "latvia/national/acts",
    "error": null,
-   "finished": "2026-12-23T05:09:51Z",
+   "finished": "2026-12-26T21:10:18Z",
    "flags": [
     {
      "detail": "1 items at the source are not here with no reason",
@@ -219,7 +212,7 @@
    },
    "snapshot": "2026-12-19",
    "source": "saeima-data",
-   "started": "2026-12-23T05:09:45Z",
+   "started": "2026-12-26T21:10:08Z",
    "unexplained": 1,
    "update": {
     "commits": 0,
