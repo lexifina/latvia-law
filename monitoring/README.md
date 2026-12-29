@@ -6,21 +6,24 @@
 
 Kā global-law uzrauga visas valstis: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Šī lapa ir tas pats tikai par valsti Latvija: katra reize, kad tiek lasīts oficiāls avots, kad tas notika un kas no tā izrietēja (pievienoti, grozīti un atcelti akti). Mašīnlasāmā forma ir [data/checks/](../data/checks/) (JSON Lines, shēma `lexifina-check/1`), `git log` kā `Kind: check` commit un pa mēnešiem mapē [checks/](checks/).
 
-**Pēdējā pārbaude:** 2026-12-26 21:10 UTC, ES Publikāciju birojs (Latvijas pasākumi ES direktīvu pārņemšanai): nolasītas 1 adreses; pievienoti 0, grozīti 0, atcelti 0; bez izmaiņām; nepublicēti 21, no tiem bez iemesla 0. Atzīmes: `publish-lag`.
+**Pēdējā pārbaude:** 2026-12-29 05:10 UTC, ES Publikāciju birojs (Latvijas pasākumi ES direktīvu pārņemšanai): nolasītas 1 adreses; pievienoti 0, grozīti 0, atcelti 0; bez izmaiņām; nepublicēti 21, no tiem bez iemesla 0. Atzīmes: `publish-lag`.
 
 ## Avoti
 
 | Avots | Mapes | Cik bieži | Pēdējā sekmīgā pārbaude | Pēdējais rezultāts | Stāvoklis |
 | --- | --- | --- | --- | --- | --- |
-| [likumi.lv ("Latvijas Vēstnesis"): konsolidētie likumi](https://likumi.lv/ta/veids/saeima/likumi) | `likumi/`, `satversme/` | katru dienu | 2026-12-26 21:10 UTC | atrastas izmaiņas | vērots: likumi.lv nav atvērto datu, API vai ELI saraksta, un robots.txt slēdz tā RSS plūsmas; tikai saraksti, ne teksti. Šis repozitorijs tekstus lasīja likumi.lv (agrāk ar Internet Archive kopijām, sk. REPRODUCE.md) |
-| [data.gov.lv: Saeimas sēdes (balsojumi, darba kārtības, debates)](https://data.gov.lv/dati/lv/dataset/saeimas-sedes) | `saeima/` | katru dienu | 2026-12-26 21:10 UTC | atrastas izmaiņas, ar atzīmi | vērots: parlamenta ieraksti, nevis tiesību aktu teksts; CC0 |
-| [ES Publikāciju birojs (Latvijas pasākumi ES direktīvu pārņemšanai)](https://publications.europa.eu/webapi/rdf/sparql) | `eu-nim/` | katru dienu | 2026-12-26 21:10 UTC | bez izmaiņām | vērots: tikai pasākumu ieraksti; to teksti ir likumi.lv |
+| [likumi.lv ("Latvijas Vēstnesis"): konsolidētie likumi](https://likumi.lv/ta/veids/saeima/likumi) | `likumi/`, `satversme/` | katru dienu | 2026-12-29 05:09 UTC | bez izmaiņām | vērots: likumi.lv nav atvērto datu, API vai ELI saraksta, un robots.txt slēdz tā RSS plūsmas; tikai saraksti, ne teksti. Šis repozitorijs tekstus lasīja likumi.lv (agrāk ar Internet Archive kopijām, sk. REPRODUCE.md) |
+| [data.gov.lv: Saeimas sēdes (balsojumi, darba kārtības, debates)](https://data.gov.lv/dati/lv/dataset/saeimas-sedes) | `saeima/` | katru dienu | 2026-12-29 05:09 UTC | atrastas izmaiņas, ar atzīmi | vērots: parlamenta ieraksti, nevis tiesību aktu teksts; CC0 |
+| [ES Publikāciju birojs (Latvijas pasākumi ES direktīvu pārņemšanai)](https://publications.europa.eu/webapi/rdf/sparql) | `eu-nim/` | katru dienu | 2026-12-29 05:10 UTC | bez izmaiņām | vērots: tikai pasākumu ieraksti; to teksti ir likumi.lv |
 | ["Latvijas Vēstnesis", oficiālais izdevums (normatīvie akti 1993-1998)](https://www.vestnesis.lv) | `vestnesis/` | — | — | — | slēgts avots: 1993.-1998. gadā publicētie normatīvie akti, noslēgts kopums: pagātnes laidieni nemainās; jaunu likumu publikāciju seko caur likumi.lv (tas pats izdevējs) |
 
 ## Pēdējās 30 dienas
 
 | Sākums (UTC) | Avots | Nolasīts | Pievienoti | Grozīti | Atcelti | Nepublicēti (bez iemesla) | Rezultāts | Commit |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-29 05:09](checks/2026-12.md#lv-eu-nim-20261229t050949z) | eu-nim | 1 | 0 | 0 | 0 | 21 (0) | bez izmaiņām `publish-lag` | — |
+| [2026-12-29 05:09](checks/2026-12.md#lv-saeima-data-20261229t050941z) | saeima-data | 1 | 0 | 0 | 0 | 1 (1) | atrastas izmaiņas, ar atzīmi `unexplained-gap` | — |
+| [2026-12-29 05:01](checks/2026-12.md#lv-likumi-20261229t050137z) | likumi | 304 | 0 | 0 | 0 | 10 (0) | bez izmaiņām | — |
 | [2026-12-26 21:10](checks/2026-12.md#lv-eu-nim-20261226t211018z) | eu-nim | 1 | 0 | 0 | 0 | 21 (0) | bez izmaiņām `publish-lag` | — |
 | [2026-12-26 21:10](checks/2026-12.md#lv-saeima-data-20261226t211008z) | saeima-data | 1 | 0 | 0 | 0 | 1 (1) | atrastas izmaiņas, ar atzīmi `unexplained-gap` | — |
 | [2026-12-26 20:57](checks/2026-12.md#lv-likumi-20261226t205751z) | likumi | 308 | 0 | 0 | 0 | 10 (0) | atrastas izmaiņas | [5](https://github.com/lexifina/latvia-law/compare/5f1480b8a429...6969ef765c02) |
@@ -97,18 +100,6 @@ Kā global-law uzrauga visas valstis: [global-law monitoring/](https://github.co
 | [2026-11-30 05:09](checks/2026-11.md#lv-eu-nim-20261130t050954z) | eu-nim | 1 | 0 | 0 | 0 | 6 (0) | bez izmaiņām `publish-lag` | — |
 | [2026-11-30 05:09](checks/2026-11.md#lv-saeima-data-20261130t050948z) | saeima-data | 1 | 0 | 0 | 0 | 0 (0) | bez izmaiņām | — |
 | [2026-11-30 05:01](checks/2026-11.md#lv-likumi-20261130t050137z) | likumi | 302 | 0 | 0 | 0 | 9 (0) | bez izmaiņām `verify-differ` | — |
-| [2026-11-29 05:09](checks/2026-11.md#lv-eu-nim-20261129t050949z) | eu-nim | 1 | 0 | 0 | 0 | 6 (0) | bez izmaiņām `publish-lag` | — |
-| [2026-11-29 05:09](checks/2026-11.md#lv-saeima-data-20261129t050942z) | saeima-data | 1 | 0 | 0 | 0 | 0 (0) | bez izmaiņām | — |
-| [2026-11-29 05:01](checks/2026-11.md#lv-likumi-20261129t050136z) | likumi | 302 | 0 | 0 | 0 | 9 (0) | bez izmaiņām `audit-disagrees` | — |
-| [2026-11-28 09:01](checks/2026-11.md#lv-eu-nim-20261128t090133z) | eu-nim | 1 | 0 | 1 | 0 | 6 (0) | atrastas izmaiņas `publish-lag` | — |
-| [2026-11-28 08:01](checks/2026-11.md#lv-eu-nim-20261128t080133z) | eu-nim | 0 | 0 | 0 | 0 | 0 (0) | pārbaude neizdevās | — |
-| [2026-11-28 07:01](checks/2026-11.md#lv-eu-nim-20261128t070133z) | eu-nim | 0 | 0 | 0 | 0 | 0 (0) | pārbaude neizdevās | — |
-| [2026-11-28 05:09](checks/2026-11.md#lv-eu-nim-20261128t050955z) | eu-nim | 4 | 0 | 0 | 0 | 0 (0) | avots neatbildēja | — |
-| [2026-11-28 05:09](checks/2026-11.md#lv-saeima-data-20261128t050949z) | saeima-data | 1 | 0 | 0 | 0 | 0 (0) | bez izmaiņām | — |
-| [2026-11-28 05:01](checks/2026-11.md#lv-likumi-20261128t050135z) | likumi | 302 | 0 | 1 | 0 | 8 (0) | atrastas izmaiņas `verify-differ` | [2](https://github.com/lexifina/latvia-law/compare/9bbb0f3fe3ff...ab2c730080a5) |
-| [2026-11-27 05:10](checks/2026-11.md#lv-eu-nim-20261127t051033z) | eu-nim | 1 | 0 | 0 | 0 | 6 (0) | bez izmaiņām `publish-lag` | — |
-| [2026-11-27 05:09](checks/2026-11.md#lv-saeima-data-20261127t050942z) | saeima-data | 32 | 0 | 0 | 0 | 0 (0) | bez izmaiņām | — |
-| [2026-11-27 05:01](checks/2026-11.md#lv-likumi-20261127t050135z) | likumi | 300 | 0 | 0 | 0 | 8 (0) | bez izmaiņām `verify-differ` | — |
 
 ## Pārbaudiet paši
 
