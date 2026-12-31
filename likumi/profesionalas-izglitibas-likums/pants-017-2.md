@@ -7,8 +7,8 @@
 2) izstrādā un apstiprina nolikumu par akadēmiskajiem amatiem koledžā un kārtību, kādā pieņem darbā šajos amatos, kā arī akadēmiskā personāla vērtēšanas kritērijus;
 3) (izslēgts ar 04.06.2026. likumu);
 4) lemj par prasībām, procedūrām un pārbaudījumiem kvalifikāciju iegūšanai;
-5) sagatavo priekšlikumus par studiju maksu īsā cikla profesionālās augstākās izglītības programmās tajās studiju vietās, kuras netiek finansētas no valsts budžeta līdzekļiem, un iesniedz apstiprināšanai dibinātājam;
-6) nosaka no valsts budžeta līdzekļiem finansēto studiju vietu sadalījuma kārtību īsā cikla profesionālās augstākās izglītības programmās studējošajiem.
+5) sagatavo priekšlikumus par studiju maksu īsā cikla profesionālās augstākās izglītības programmu studiju vietās un iesniedz tos apstiprināšanai dibinātājam;
+6) sagatavo priekšlikumus par studiju vietu skaitu un principiem, pēc kādiem studiju vieta finansējama par koledžas finanšu līdzekļiem, un iesniedz tos apstiprināšanai dibinātājam.
 (5) Saskaņā ar dibinātāja apstiprināto koledžas attīstības stratēģiju koledžas dome:
 1) apstiprina koledžas studiju procesa attīstības plānu;
 2) apstiprina koledžas lietišķo pētījumu attīstības plānu un rosina konkrētu lietišķo pētījumu attīstības virzienus;

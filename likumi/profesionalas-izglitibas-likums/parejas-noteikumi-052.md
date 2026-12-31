@@ -1,0 +1,1 @@
+52. Koledžās studējošie, kuri līdz 2026. gada 30. decembrim imatrikulēti studiju vietās, kas finansētas no valsts budžeta līdzekļiem, ir tiesīgi turpināt studijas studiju vietās, kas pilnībā finansētas no koledžas līdzekļiem, un piemērojami tie studiju līgumu noteikumi, kas ir spēkā 2026. gada 30. decembrī.
