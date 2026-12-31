@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T05:10:07Z",
+ "generated": "2026-12-31T05:10:47Z",
  "latest": {
   "eu-nim|latvia/national/acts": {
    "attempt": 1,
@@ -15,11 +15,11 @@
     "repo": 5827,
     "source_in_scope": 5848
    },
-   "check_id": "lv-eu-nim-20261229T050949Z",
+   "check_id": "lv-eu-nim-20261231T051038Z",
    "commits": null,
    "corpus": "latvia/national/acts",
    "error": null,
-   "finished": "2026-12-29T05:10:06Z",
+   "finished": "2026-12-31T05:10:46Z",
    "flags": [
     {
      "detail": "18 items new or changed at the source over 7 days ago are not here yet",
@@ -44,51 +44,52 @@
    },
    "snapshot": "2026-12-18",
    "source": "eu-nim",
-   "started": "2026-12-29T05:09:49Z",
+   "started": "2026-12-31T05:10:38Z",
    "unexplained": 0,
    "verify": null
   },
   "likumi|latvia/national/acts": {
    "attempt": 1,
    "audit": {
-    "match_neither": 0,
-    "match_new": 5,
+    "match_neither": 1,
+    "match_new": 4,
     "match_old": 0,
     "method": "the official gazette \"Latvijas Vēstnesis\" (www.vestnesis.lv/ta/id/<id>, the act as officially published; check, update and verify read likumi.lv's consolidated text): a change published this check, every run of words it put in found in the amending law as published (letters and digits); a new law, and a sampled law held in one version, every unit found in its own publication",
     "rows": [
      {
-      "id": "38880",
-      "published": false,
-      "read": "https://www.vestnesis.lv/ta/id/38880",
-      "units": 9,
+      "commit": "IL: 12. pants (Saeimas 14.05.2026. likums)",
+      "id": "50759",
+      "published": true,
+      "read": "https://www.vestnesis.lv/ta/id/368489",
       "verdict": "match_new"
      },
      {
-      "id": "11359",
+      "commit": "PrIL: 3 provisions (Saeimas 14.05.2026. likums)",
+      "id": "20244",
+      "published": true,
+      "read": "https://www.vestnesis.lv/ta/id/368490",
+      "verdict": "match_neither",
+      "why": "2 not in the gazette text, e.g. 'profesionālāsaugstākāsizglītībasprogrammuīstenošanāarīaugstskolasvaikoledžaslīdz'"
+     },
+     {
+      "id": "266158",
       "published": false,
-      "read": "https://www.vestnesis.lv/ta/id/11359",
-      "units": 8,
+      "read": "https://www.vestnesis.lv/ta/id/266158",
+      "units": 29,
       "verdict": "match_new"
      },
      {
-      "id": "4028",
+      "id": "272129",
       "published": false,
-      "read": "https://www.vestnesis.lv/ta/id/4028",
+      "read": "https://www.vestnesis.lv/ta/id/272129",
+      "units": 27,
+      "verdict": "match_new"
+     },
+     {
+      "id": "147542",
+      "published": false,
+      "read": "https://www.vestnesis.lv/ta/id/147542",
       "units": 6,
-      "verdict": "match_new"
-     },
-     {
-      "id": "243486",
-      "published": false,
-      "read": "https://www.vestnesis.lv/ta/id/243486",
-      "units": 8,
-      "verdict": "match_new"
-     },
-     {
-      "id": "371592",
-      "published": false,
-      "read": "https://www.vestnesis.lv/ta/id/371592",
-      "units": 7,
       "verdict": "match_new"
      }
     ],
@@ -96,7 +97,7 @@
     "unread": 0
    },
    "census": {
-    "amending_in_force_later": 37,
+    "amending_in_force_later": 35,
     "amending_laws_read": 174,
     "checked": 251,
     "current": 1754,
@@ -110,21 +111,37 @@
     "repo_read": "2026-12-24",
     "source_in_scope": 1758
    },
-   "check_id": "lv-likumi-20261229T050137Z",
-   "commits": null,
+   "check_id": "lv-likumi-20261231T050138Z",
+   "commits": {
+    "count": 2,
+    "from": "079ff53f58f832f5f568091e8630d1a36900c49a",
+    "to": "43f673864f1f38b6ed81bf2d32add3789cef893c"
+   },
    "corpus": "latvia/national/acts",
    "error": null,
-   "finished": "2026-12-29T05:09:41Z",
-   "flags": [],
+   "finished": "2026-12-31T05:10:31Z",
+   "flags": [
+    {
+     "detail": "1 of 251 texts differ from the source",
+     "flag": "verify-differ"
+    },
+    {
+     "detail": "1 of 5 read again by a second route disagree",
+     "flag": "audit-disagrees"
+    }
+   ],
    "gap": 10,
-   "note": "1754 laws held here in 1755 folders (the Satversme is in satversme/ and likumi/latvijas-republikas-satversme/); the newest version held here is of 2026-12-24, taken as the day this repository last read likumi.lv; 40 laws about one named private person (recognition as a citizen, a property or individual-justice law) are not held here, as no law of that kind is: out of scope, not listed (they name private persons); amending laws compared: 174 in force from 2026-07-02 or later; 37 amending laws of laws held here come into force later",
-   "outcome": "no-change",
+   "note": "1754 laws held here in 1755 folders (the Satversme is in satversme/ and likumi/latvijas-republikas-satversme/); the newest version held here is of 2026-12-24, taken as the day this repository last read likumi.lv; 40 laws about one named private person (recognition as a citizen, a property or individual-justice law) are not held here, as no law of that kind is: out of scope, not listed (they name private persons); amending laws compared: 174 in force from 2026-07-04 or later; 35 amending laws of laws held here come into force later",
+   "outcome": "changed",
    "published": {
     "added": [],
-    "changed": [],
+    "changed": [
+     "20244",
+     "50759"
+    ],
     "removed": []
    },
-   "requests": 304,
+   "requests": 306,
    "runner": "lawwatch latvia (b885292787)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -134,27 +151,29 @@
    },
    "snapshot": "2026-12-23",
    "source": "likumi",
-   "started": "2026-12-29T05:01:37Z",
+   "started": "2026-12-31T05:01:38Z",
    "unexplained": 0,
    "update": {
     "added": 0,
-    "changed": 0,
-    "commits": 0,
+    "changed": 2,
+    "commits": 2,
     "kept": 1,
     "no_new_version": 4,
-    "read": 5
+    "read": 7
    },
    "verify": {
     "cycle_days": 7,
-    "examples": [],
+    "examples": [
+     "370622 (likumi/imigracijas-likums): 1 unit(s) differ, e.g. parejas-noteikumi-003; the same version (2026-09-15)"
+    ],
     "laws_held": 1754,
     "method": "a rotating sweep, a seventh of the held laws a check: each law's own likumi.lv page (likumi.lv/ta/id/<id>, the version in force today) read with the builder's reader (likumi.py as the runner set it up) against the law's folder at the tip, unit for unit as the runner's own check compares them, spacing aside (the builder's rule: spacing alone is never a change); units the page shows with a note putting them in force after today are not compared",
-    "ok": true,
+    "ok": false,
     "swept": 251,
-    "units_checked": 6832,
+    "units_checked": 5637,
     "unread": 0,
     "versions_checked": 251,
-    "versions_differ": 0
+    "versions_differ": 1
    }
   },
   "saeima-data|latvia/national/acts": {
@@ -173,11 +192,11 @@
     "repo": 2043,
     "source_in_scope": 2044
    },
-   "check_id": "lv-saeima-data-20261229T050941Z",
+   "check_id": "lv-saeima-data-20261231T051031Z",
    "commits": null,
    "corpus": "latvia/national/acts",
    "error": null,
-   "finished": "2026-12-29T05:09:49Z",
+   "finished": "2026-12-31T05:10:38Z",
    "flags": [
     {
      "detail": "1 items at the source are not here with no reason",
@@ -202,7 +221,7 @@
    },
    "snapshot": "2026-12-19",
    "source": "saeima-data",
-   "started": "2026-12-29T05:09:41Z",
+   "started": "2026-12-31T05:10:31Z",
    "unexplained": 1,
    "update": {
     "commits": 0,
