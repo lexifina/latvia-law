@@ -1,0 +1,1 @@
+221. Grozījumus šā likuma 11. panta 12.¹ daļā, kas paredz paziņotās saimnieciskās darbības ieņēmumos neietvert ar īpašuma izmantošanu saistītus maksājumus trešajām personām, piemēro ar 2026. gada 1. janvāri.

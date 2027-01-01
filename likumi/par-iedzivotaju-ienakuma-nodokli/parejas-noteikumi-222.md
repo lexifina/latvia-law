@@ -1,0 +1,1 @@
+222. Nosakot kopējo taksācijas gada ienākumu pārsniegumu virs 200 000 euro saskaņā ar šā likuma 15.¹ pantu, 2025., 2026. un 2027. gadā tajā neietver ienākumu no kapitāla pieauguma, kuram piemēro šā likuma pārejas noteikumu 196. punktu.

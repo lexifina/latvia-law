@@ -1,6 +1,6 @@
 13. pants. Atvieglojumi maksātājam
 1. Maksātājam paredzēti šādi atvieglojumi:
-1) par katras šajā punktā minētās personas uzturēšanu, ja šai personai nav piešķirta pensija un tā nesaņem pensiju saskaņā ar likumu "Par valsts pensijām" vai citas valsts pensiju, izņemot apgādnieka zaudējuma pensiju - vienam no apgādniekiem:
+1) par katras šajā punktā minētās personas uzturēšanu, ja tiek izpildīts viens no šā panta 1.³ daļā noteiktajiem nosacījumiem un šai personai nav piešķirta pensija un tā nesaņem pensiju saskaņā ar likumu "Par valsts pensijām" vai citas valsts pensiju, izņemot apgādnieka zaudējuma pensiju - vienam no apgādniekiem:
 a) par nepilngadīgu bērnu,
 b) par bērnu, kamēr viņš turpina vispārējās, profesionālās, augstākās vai speciālās izglītības iegūšanu, bet ne ilgāk kā līdz 24 gadu vecuma sasniegšanai,
 c) (izslēgts ar 30.11.2015. likumu),
@@ -20,6 +20,9 @@ n) par nestrādājošu laulāto, kura apgādībā ir pieci bērni līdz 18 gadu 
 4) personām, kuras saskaņā ar normatīvajiem aktiem ir atzītas par personām ar invaliditāti vai politiski represētām personām, nodokļu papildu atvieglojumu apmēru un to piemērošanas kārtību nosaka Ministru kabinets.
 1.¹ (Izslēgta ar 14.11.2008. likumu.)
 1.² Šā panta pirmās daļas 1. punktā minētais nodokļa atvieglojums par apgādībā esošu personu ir 250 euro mēnesī. Šā panta pirmās daļas 1. punktā minēto nodokļa atvieglojumu gadam veido visu gada mēnešu nodokļa atvieglojumu summa.
+1.³ Šā panta pirmās daļas 1. punktā noteikto atvieglojumu piemēro, ja tiek izpildīts viens no šādiem nosacījumiem:
+1) šā panta pirmās daļas 1. punktā minētās personas deklarētā dzīvesvieta ir Latvijā, citā Eiropas Savienības dalībvalstī vai Eiropas Ekonomikas zonas valstī;
+2) šā panta pirmās daļas 1. punktā minētā persona uzturas citā Eiropas Savienības dalībvalstī, Eiropas Ekonomikas zonas valstī vai trešajā valstī, lai iegūtu vispārējo, profesionālo, augstāko vai speciālo izglītību, un tās deklarētā dzīvesvieta vismaz pēdējos sešus mēnešus pirms došanās uz attiecīgo valsti ir bijusi Latvijā, citā Eiropas Savienības dalībvalstī vai Eiropas Ekonomikas zonas valstī.
 2. (Izslēgta ar 07.12.2023. likumu)
 3. Šā panta pirmās daļas 1. punktā noteiktie atvieglojumi nav piemērojami, ja šajā punktā minētās personas (izņemot personas līdz 19 gadu vecumam, kuras mācās vispārējās, profesionālās, augstākās vai speciālās izglītības iestādē un taksācijas gada laikā no 1. jūnija līdz 31. augustam saņem ar algas nodokli vai sezonas laukstrādnieku nodokli apliekamus ienākumus) patstāvīgi saņem ar nodokli apliekamos ienākumus (izņemot apgādnieka zaudējuma pensiju, kas piešķirta saskaņā ar likumu "Par valsts pensijām"), kas pārsniedz noteikto nodokļa atvieglojuma apmēru, vai bezdarbnieka pabalstu (stipendiju) vai tās uztur kāda cita persona. Maksātāja ienākumiem, kuriem piemērojama šā likuma 15. panta piektajā, sestajā, septītajā, 7.¹, 7.², astotajā, desmitajā, divpadsmitajā un 19.² daļā noteiktā nodokļa likme, ienākumam pielīdzināmiem aizdevumiem un ienākumam, par kuru tiek maksāta samazinātā patentmaksa, nepiemēro šā panta pirmās daļas 1. un 4. punktā noteiktos atvieglojumus.
 3.¹ Atvieglojumu par tāda nepilngadīga bērna uzturēšanu, par kuru tiek veiktas uzturlīdzekļu izmaksas no Uzturlīdzekļu garantiju fonda, piemēro tam nodokļa maksātājam, kuram Uzturlīdzekļu garantiju fonda administrācija izmaksā uzturlīdzekļus par šo bērnu.
