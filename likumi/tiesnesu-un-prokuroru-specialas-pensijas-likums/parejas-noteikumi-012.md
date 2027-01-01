@@ -1,0 +1,1 @@
+12. Tiesībsargam, kurš iecelts amatā līdz 2026. gada 31. decembrim un ir nostrādājis šajā amatā 10 gadus, piešķir izdienas pensiju saskaņā ar Tiesnešu izdienas pensiju likumu, kas bija spēkā līdz 2026. gada 31. decembrim.

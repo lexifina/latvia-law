@@ -1,0 +1,1 @@
+13. Ministru kabinets sadarbībā ar Tieslietu padomi līdz 2030. gada 1. martam veic izvērtējumu un informē Saeimu par šā likuma ietekmi uz tiesu varas neatkarības garantijām un cilvēkresursu politiku, tostarp tiesnešu un prokuroru ataudzi.

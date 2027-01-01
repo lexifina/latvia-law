@@ -1,0 +1,1 @@
+7. Personām, kurām 2026. gada 31. decembrī izdienas stāžs atbilstoši Tiesnešu izdienas pensiju likumam un Prokuroru izdienas pensiju likumam pārsniedz 10 gadus, bet nav lielāks par 15 gadiem, speciālo pensiju aprēķina no personas vidējās mēneša darba samaksas par pēdējo piecu gadu periodu, kas beidzas divus mēnešus pirms personas atbrīvošanas no amata.
