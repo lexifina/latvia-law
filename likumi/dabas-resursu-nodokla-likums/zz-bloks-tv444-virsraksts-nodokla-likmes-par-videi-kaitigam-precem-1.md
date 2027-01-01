@@ -1,4 +1,4 @@
-1. Nodokļa likmes par videi kaitīgām precēm, izņemot elektriskās un elektroniskās iekārtas, kas noteiktas Atkritumu apsaimniekošanas likuma 1. panta 22. punktā
+1. Nodokļa likmes līdz 2026. gada 31. decembrim par videi kaitīgām precēm, izņemot elektriskās un elektroniskās iekārtas, kas noteiktas Atkritumu apsaimniekošanas likuma 1. panta 22. punktā
 Nr.
 p. k.
 Preces veids
@@ -73,6 +73,50 @@ gab.
 0,33
 0,33
 0,33
+1.¹ Nodokļa likmes no 2027. gada 1. janvāra par videi kaitīgām precēm, izņemot elektriskās un elektroniskās iekārtas, kas noteiktas Atkritumu apsaimniekošanas likuma 1. panta 22. punktā
+Nr. p. k.
+Preces veids
+Mērvienība
+Likme no 2027. gada 1. janvāra (euro)
+1.
+Smēreļļas
+kg
+0,17
+2.
+Baterijas (arī tādas, kas iestrādātas ierīcēs un transportlīdzekļos):
+kg
+2.1.
+rūpnieciskās baterijas (arī bateriju sistēmas)
+kg
+2,00
+2.2.
+elektrotransportlīdzekļu baterijas, kas paredzētas ceļu satiksmē izmantojamu elektroautomobiļu vai hibrīdautomobiļu vilces nodrošināšanai
+kg
+0,25
+2.3.
+pārnēsājamās baterijas
+kg
+11,00
+2.4.
+vieglo pārvietošanās līdzekļu (LMT (skrejriteņu)) baterijas
+kg
+11,00
+2.5.
+startera, apgaismes shēmas un aizdedzes (SLI) baterijas
+kg
+0,74
+3.
+Ozona slāni noārdošās vielas (freoni, haloni un citas) (onp - ozona noārdīšanas potenciāls)
+kg onp
+2,22
+4.
+Visu veidu riepas
+kg
+0,66
+5.
+Eļļas un degvielas filtri
+kg
+1,32
 2. Nodokļa likmes par elektriskajām un elektroniskajām iekārtām, kas noteiktas Atkritumu apsaimniekošanas likuma 1.panta 22.punktā, līdz 2018.gada 30.jūnijam
 Nr.p. k.Preces veidsLikme
 (euro) par 1 kg
