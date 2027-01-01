@@ -1,8 +1,12 @@
 58.¹ pants. Zinātnes doktora grāda piešķiršana
-(1) (Daļa stājas spēkā 01.01.2027. un iekļauta likuma redakcijā uz 01.01.2027. Sk. pārejas noteikumu 108. punktu)
-(2) (Daļa stājas spēkā 01.01.2027. un iekļauta likuma redakcijā uz 01.01.2027. Sk. pārejas noteikumu 108. punktu)
-(3) (Daļa stājas spēkā 01.01.2027. un iekļauta likuma redakcijā uz 01.01.2027. Sk. pārejas noteikumu 108. punktu)
-(4) (Daļa stājas spēkā 01.01.2027. un iekļauta likuma redakcijā uz 01.01.2027. Sk. pārejas noteikumu 108. punktu)
-(5) (Daļa stājas spēkā 01.01.2027. un iekļauta likuma redakcijā uz 01.01.2027. Sk. pārejas noteikumu 108. punktu)
+(1) Zinātnes doktora grādu pēc akreditētas akadēmiskās doktora studiju programmas apguves un promocijas darba aizstāvēšanas piešķir augstskolas promocijas padome. Augstskola nosaka kārtību, kādā piešķir zinātnes doktora grādu.
+(2) Promocijas darbs ir oriģināls pētījums, kas izstrādāts patstāvīgi, lai iegūtu zinātnes doktora grādu, un kas publiski aizstāvams par tā novērtēšanu un zinātnes doktora grāda piešķiršanu atbildīgās promocijas padomes sanāksmē.
+(3) Zinātnes doktora grāda iegūšanai nepieciešamo promocijas darbu doktorants izstrādā promocijas darba vadītāja vadībā augstskolas noteiktajā kārtībā. Pamatprasības akadēmiskās doktora studiju programmas īstenošanā iesaistīto promocijas darba vadītāju zinātniskajai un pedagoģiskajai kvalifikācijai nosaka Ministru kabinets.
+(4) Personai ir tiesības aizstāvēt promocijas darbu vienā no šādiem gadījumiem:
+1) tā ir izpildījusi visas nepieciešamās prasības, kas ietvertas akreditētā akadēmiskajā doktora studiju programmā viena zinātnes doktora grāda iegūšanai, un sagatavojusi promocijas darbu aizstāvēšanai;
+2) kopīgās akadēmiskās doktora studiju programmas ietvaros atbilstoši šā likuma 55.¹ pantam tā ir izpildījusi visas nepieciešamās prasības, kas ietvertas akreditētā kopīgajā akadēmiskajā doktora studiju programmā zinātnes doktora grāda iegūšanai, un sagatavojusi promocijas darbu aizstāvēšanai;
+3) kopīgas doktorantūras ietvaros atbilstoši šā likuma 59.⁴ pantam tā ir izpildījusi visas nepieciešamās prasības, kas ietvertas licencētā vai akreditētā akadēmiskajā doktora studiju programmā zinātnes doktora grāda iegūšanai, un sagatavojusi promocijas darbu aizstāvēšanai;
+4) augstskola ir atzinusi personas ārpus formālās izglītības apgūtos rezultātus, profesionālajā pieredzē iegūto kompetenci un iepriekšējā izglītībā sasniegtos studiju rezultātus atbilstoši šā likuma 59.³ pantam, un persona ir sagatavojusi promocijas darbu aizstāvēšanai.
+(5) Promocijas padome, atklāti balsojot, pieņem lēmumu par zinātnes doktora grāda piešķiršanu vai atteikumu piešķirt grādu.
 (6) Latvijas zinātnes doktora grāda nosaukums ir zinātnes doktors (philosophiae doctor) un tā oficiālais saīsinājums - Ph. D.
-(7) (Daļa stājas spēkā 01.01.2027. un iekļauta likuma redakcijā uz 01.01.2027. Sk. pārejas noteikumu 108. punktu)
+(7) Augstskola aizstāvētu promocijas darbu izvieto savā brīvi pieejamā tīmekļvietnē, izņemot gadījumu, kad augstskola saskaņā ar Informācijas atklātības likumu promocijas darbu ir klasificējusi kā ierobežotas pieejamības informāciju.

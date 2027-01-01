@@ -1,8 +1,12 @@
 58.³ pants. Profesionālā doktora grāda mākslās piešķiršana
-(1) (Daļa stājas spēkā 01.01.2027. un iekļauta likuma redakcijā uz 01.01.2027. Sk. pārejas noteikumu 108. punktu)
-(2) (Daļa stājas spēkā 01.01.2027. un iekļauta likuma redakcijā uz 01.01.2027. Sk. pārejas noteikumu 108. punktu)
-(3) (Daļa stājas spēkā 01.01.2027. un iekļauta likuma redakcijā uz 01.01.2027. Sk. pārejas noteikumu 108. punktu)
-(4) (Daļa stājas spēkā 01.01.2027. un iekļauta likuma redakcijā uz 01.01.2027. Sk. pārejas noteikumu 108. punktu)
-(5) (Daļa stājas spēkā 01.01.2027. un iekļauta likuma redakcijā uz 01.01.2027. Sk. pārejas noteikumu 108. punktu)
-(6) (Daļa stājas spēkā 01.01.2027. un iekļauta likuma redakcijā uz 01.01.2027. Sk. pārejas noteikumu 108. punktu)
+(1) Profesionālo doktora grādu mākslās pēc akreditētas profesionālās doktora studiju programmas mākslās apguves un doktora teorētiskā pētījuma, mākslinieciskās jaunrades darba izstrādāšanas un aizstāvēšanas piešķir valsts pārbaudījumu komisija. Augstskola nosaka kārtību, kādā piešķir profesionālo doktora grādu mākslās.
+(2) Doktora teorētiskais pētījums ir oriģināls mākslinieciskajā jaunradē un zinātnē balstīts pētījums, kas saistīts ar mākslinieciskās jaunrades darbu un sniedz jaunas atziņas mākslinieciskās darbības jomā.
+(3) Mākslinieciskās jaunrades darbs ir pētniecībā balstīts, mākslu studiju ietvaros izstrādāts mākslinieciski augstvērtīgs darbs, kura pamatā ir īstenota unikāla mākslinieciska ideja.
+(4) Profesionālā doktora studiju grāda mākslās iegūšanai nepieciešamo doktora teorētisko pētījumu un mākslinieciskās jaunrades darbu doktorants veic darba vadītāja un, ja nepieciešams, augstskolas noteiktajā kārtībā arī līdzvadītāja vadībā. Pamatprasības profesionālo doktora studiju programmu mākslās īstenošanā iesaistīto doktora teorētiskā pētījuma un mākslinieciskās jaunrades darba vadītāja zinātniskajai un pedagoģiskajai kvalifikācijai nosaka Ministru kabinets.
+(5) Personai ir tiesības aizstāvēt doktora teorētisko pētījumu un mākslinieciskās jaunrades darbu vienā no šādiem gadījumiem:
+1) tā ir izpildījusi visas prasības, kas ietvertas akreditētā profesionālajā doktora studiju programmā mākslās, kā arī sagatavojusi doktora teorētisko pētījumu un mākslinieciskās jaunrades darbu aizstāvēšanai;
+2) kopīgas doktorantūras ietvaros atbilstoši šā likuma 59.⁴ pantam tā ir izpildījusi visas nepieciešamās prasības, kas ietvertas akreditētā profesionālajā doktora studiju programmā mākslās profesionālā doktora grāda mākslās iegūšanai, un sagatavojusi doktora teorētisko pētījumu un mākslinieciskās jaunrades darbu aizstāvēšanai;
+3) kopīgās profesionālās doktora studiju programmas mākslās ietvaros atbilstoši šā likuma 55.¹ pantam tā ir izpildījusi visas nepieciešamās prasības, kas ietvertas akreditētā kopīgajā profesionālajā doktora studiju programmā mākslās profesionālā doktora grāda mākslās iegūšanai, un sagatavojusi doktora teorētisko pētījumu un mākslinieciskās jaunrades darbu aizstāvēšanai;
+4) augstskola ir atzinusi personas ārpus formālās izglītības apgūtos rezultātus, profesionālajā pieredzē iegūto kompetenci un iepriekšējā izglītībā sasniegtos studiju rezultātus atbilstoši šā likuma 59.³ pantam, un persona ir sagatavojusi doktora teorētisko pētījumu un mākslinieciskās jaunrades darbu aizstāvēšanai.
+(6) Valsts pārbaudījumu komisija, atklāti balsojot, pieņem lēmumu par profesionālā doktora grāda mākslās piešķiršanu vai atteikumu piešķirt grādu.
 (7) Latvijas profesionālā doktora grāda mākslās nosaukums ir doktors mākslās (artium doctor) un tā oficiālais saīsinājums - Art. D.
