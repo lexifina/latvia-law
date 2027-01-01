@@ -1,5 +1,6 @@
 80. Izņēmumus no šā likuma 79.panta noteikumiem pieļauj:
-1) zvērinātam notāram, tiesu, prokuratūras un pirmstiesas izmeklēšanas iestāžu amatpersonām - sakarā ar amata pienākumu pildīšanu;
+1) zvērinātam notāram, zvērinātam tiesu izpildītājam, tiesu, prokuratūras un pirmstiesas izmeklēšanas iestāžu amatpersonām - sakarā ar amata pienākumu pildīšanu;
+1¹) bāriņtiesai - sakarā ar amata pienākumu pildīšanu mantojuma lietas ietvaros;
 2) citu resoru amatpersonām un privātpersonām - ar akta vai apliecinājuma dalībnieku piekrišanu vai ar Latvijas Zvērinātu notāru padomes atļauju;
 3) Latvijas Zvērinātu notāru padomei - atbilstoši šā likuma 230.pantā noteiktajai kompetencei;
 4) šajā likumā noteiktajos gadījumos.

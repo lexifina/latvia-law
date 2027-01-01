@@ -5,10 +5,10 @@
 4) nodrošina zvērinātu notāru profesionālo izaugsmi, pieprasa un apkopo informāciju par zvērinātu notāru praksi, gādā par tās saskaņošanu, iesniedz ierosinājumus un dod atzinumus likumdošanas un notariālās prakses jautājumos;
 5) pārzina zvērinātu notāru palīgu sagatavošanu;
 6) uzrauga un kontrolē zvērinātu notāru un zvērinātu notāru palīgu darbību, izskata par viņiem iesniegtās sūdzības un ziņojumus, kā arī uzliek viņiem disciplinārsodus;
-6¹) vismaz reizi gadā pārbauda katra zvērināta notāra darbību, grāmatas un lietas;
+6¹) (izslēgts ar 03.09.2026. likumu);
 7) pēc zvērināta notāra vai klienta lūguma nosaka atlīdzības apmēru par zvērināta notāra darbībām gadījumos, kad par to takse nav paredzēta vai par to radušās domstarpības;
 8) izveido zvērinātu notāru amata darbību iekšējās kontroles pastāvīgu komisiju un nosaka tās darbības kārtību;
-9) Ministru kabineta noteiktajā kārtībā reizi pusgadā sniedz tieslietu ministram pārskatu par zvērinātu notāru veiktajām darbībām;
+9) tieslietu ministra noteiktajā kārtībā reizi pusgadā sniedz tieslietu ministram pārskatu par zvērinātu notāru veiktajām darbībām;
 9¹) izsniedz ziņas no mantojumu reģistra un publisko testamentu reģistra;
 10) uztur Notāru informācijas sistēmu, tai skaitā nodrošina šajā likumā noteikto reģistru darbību, izmanto sistēmas un reģistru datus šajā likumā noteikto Latvijas Zvērinātu notāru padomes pienākumu veikšanai;
 11) Ministru kabineta noteiktajā kārtībā izsniedz ziņas par nākotnes pilnvarojumiem;

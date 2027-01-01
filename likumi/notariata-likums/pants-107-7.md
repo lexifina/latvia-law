@@ -7,5 +7,5 @@
 6) atzīmi par divu mēnešu termiņu saistības labprātīgai izpildei un notariālā izpildu akta iesniegšanu zvērinātam tiesu izpildītājam pēc minētā termiņa iestāšanās, ja notariālajā izpildu aktā noteikts personas pienākums atbrīvot nomāto, īrēto vai patapināto īpašumu pirms līgumā noteiktā termiņa beigām.
 Notariālo izpildu aktu izsniedz kreditoram, un tā izsniegšana nav pārsūdzama tiesā.
 Ja izpilde izdarāma dažādās vietās vai akts taisīts par labu vairākiem kreditoriem vai vērsts pret vairākiem parādniekiem, zvērināts notārs pēc kreditora lūguma izsniedz vairākus notariālos izpildu aktus. Ja tiek izsniegti vairāki notariālie izpildu akti, katrā no tiem precīzi norāda izpildes vietu (tiesas apgabalu) vai to saistības daļu, kura pēc šā notariālā izpildu akta izpildāma, bet solidārās piedziņas gadījumā - arī parādnieku, pret kuru vēršama piedziņa pēc šā notariālā izpildu akta.
-Notariālā izpildu akta paraugu apstiprina Ministru kabinets.
+Notariālā izpildu akta paraugu apstiprina Latvijas Zvērinātu notāru padome.
 Ja pēc notariālā izpildu akta izsniegšanas kāds no dalībniekiem izstājas (fiziskās personas nāve, juridiskā persona beidz pastāvēt, prasījuma cesija vai citi apstākļi), zvērināts notārs pēc kreditora lūguma atļauj aizstāt šo dalībnieku tā tiesību pārņēmējam un groza izsniegto notariālo izpildu aktu.

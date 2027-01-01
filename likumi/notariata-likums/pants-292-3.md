@@ -6,5 +6,5 @@ Notariālajā aktā par aizgādnības nodibināšanu mantojumam norāda:
 4) apstākļus, uz kuru pamata mantojumam nodibināma aizgādnība;
 5) bāriņtiesu, kurai notariālais akts par aizgādnības nodibināšanu mantojumam nosūtāms izpildīšanai un aizgādņa iecelšanai.
 Zvērināts notārs nosūta bāriņtiesai ar valsts nodevu neapmaksājamu notariālā akta par aizgādnības nodibināšanu mantojumam izrakstu.
-Ja notariālo aktu par aizgādnības nodibināšanu mantojumam taisa pēc zvērināta notāra iniciatīvas (Civillikuma 659. un 660.pants), tas nav apmaksājams ar valsts nodevu.
+(Ceturtā daļa izslēgta ar 03.09.2026. likumu)
 Ja zvērināts notārs atzīst, ka nav pamata nodibināt mantojumam aizgādnību, viņš atsakās taisīt notariālo aktu par aizgādnības nodibināšanu mantojumam.

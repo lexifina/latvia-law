@@ -1,1 +1,1 @@
-319. Mantojuma apliecību paraugus apstiprina Ministru kabinets.
+319. Mantojuma apliecību paraugus apstiprina Latvijas Zvērinātu notāru padome.

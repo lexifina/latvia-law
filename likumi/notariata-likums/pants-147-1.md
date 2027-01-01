@@ -1,0 +1,1 @@
+147.¹ Ja šā likuma 147. panta 7. punktā minētā persona septiņu mēnešu laikā pēc darba tiesisko attiecību izbeigšanas ar zvērinātu notāru vai zvērināta notāra biroju atsāk pildīt zvērināta notāra palīga amata pienākumus, tā ir atbrīvota no zvērināta notāra palīga eksāmena kārtošanas.
