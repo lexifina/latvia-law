@@ -1,12 +1,12 @@
 10. Infrastruktūras projekti:
-1) rūpniecisko teritoriju ierīkošana, ja to platība ir 2,5 hektāri un vairāk;
-2) pilsētvides attīstības projekti (piemēram, tirdzniecības centri, jaunu ūdensapgādes vai kanalizācijas ārējo tīklu būvniecība, ja to kopgarums pārsniedz 20kilometrus, vairāk nekā 300automašīnām paredzētas autostāvvietas);
+1) 10 hektāru vai lielākas teritorijas inženiertehniskā sagatavošana, lai teritorijā varētu izveidot rūpniecisku apbūvi, kas ietver tādus darbus kā transporta infrastruktūras izbūve, inženiertehniskās apgādes tīklu izbūve, teritorijas zemes līmeņa izmaiņas un citus teritorijas inženiertehniskās sagatavošanas darbus;
+2) pilsētvides attīstības projekti (tirdzniecības centri, kas aizņem 5 hektārus un lielāku platību, vairāk nekā 500 automašīnām paredzētas publiskas autostāvvietas, pilsētas kvartālu sagatavošana 10 hektāru un lielākā platībā, kas ietver transporta infrastruktūras izbūvi, inženiertehniskās apgādes tīklu izbūvi, teritorijas zemes līmeņa izmaiņas, lai teritorijā varētu izveidot dzīvojamo apbūvi, kā arī apbūvi veselības aprūpes, kultūras un izglītības iestādēm u. c.);
 3) dzelzceļa infrastruktūras projekti:
 a) jaunu dzelzceļa līniju būvniecība, ja to garums pārsniedz 2,5 kilometrus,
 b) kravas pārkraušanas iekārtu un termināļu būvniecība, ja plānotais kravu apjoms ir 10 miljoni tonnu gadā un vairāk, izņemot minēto objektu atjaunošanu (visas darbības, uz kurām neattiecas šā likuma 1.pielikums);
 4) lidlauku būvniecība (visas darbības, uz kurām neattiecas šā likuma 1.pielikums), izņemot helikopteru nosēšanās laukumu ierīkošanu medicīnas, glābšanas un militārajām vajadzībām;
 5) jauna ceļa būvniecība:
-a) ja tā garums ir 1 kilometrs un vairāk,
+a) ja tā garums ir 1 kilometrs un vairāk, izņemot komersantu un māju ceļus,
 b) ja tas paredzēts īpaši aizsargājamā dabas teritorijā, robežojas ar īpaši aizsargājamo dabas teritoriju vai paredzēts 100 metru attālumā no tās;
 5¹) ostu un kuģu piestātņu, arī zvejas ostu, būvniecība (visas darbības, uz kurām neattiecas šā likuma 1.pielikums);
 6) jaunu iekšējo ūdensceļu būvniecība, ja to garums ir 500 metru un vairāk;
