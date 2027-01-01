@@ -1,0 +1,1 @@
+32. Ja lēmums par paredzētās darbības akceptēšanu pieņemts līdz 2026. gada 31. decembrim, tā darbības termiņš ir līdz 2033. gada 31. decembrim. Pamatojoties uz ierosinātāja iesniegumu, kompetentā institūcija lemj par lēmuma darbības termiņa pagarināšanu līdz 2040. gada 31. decembrim.

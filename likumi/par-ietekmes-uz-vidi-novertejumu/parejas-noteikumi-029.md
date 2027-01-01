@@ -1,0 +1,1 @@
+29. Sākot ar 2027. gada 1. janvāri, kompetentā institūcija pieņem lēmumu par paredzētās darbības akceptēšanu vai neakceptēšanu, ja paredzētā darbība atbilst attiecīgās pašvaldības teritorijas plānojumam vai lokālplānojumam. Šis noteikums attiecas arī uz tām paredzētajām darbībām, kuru ietekmes novērtējums uzsākts līdz 2026. gada 31. decembrim, izņemot nacionālo interešu objektus.

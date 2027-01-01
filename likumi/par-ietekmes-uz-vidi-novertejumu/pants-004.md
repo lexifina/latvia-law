@@ -19,5 +19,5 @@ c) ja izmaiņas paredzētas šā likuma 1.pielikumā minētajā objektā, kuram 
 1) plānošanas dokumentiem, kas saistīti tikai ar valsts aizsardzību;
 2) plānošanas dokumentiem, kas saistīti tikai ar ārkārtas situācijām;
 3) plānošanas dokumentiem finanšu vai budžeta jomā.
-(7) Ministru kabinets, izdodot atsevišķu rīkojumu, var nepiemērot ietekmes novērtējumu paredzētajām darbībām, kas saistītas ar valsts aizsardzību, ja ietekmes novērtējuma procedūras piemērošana var nelabvēlīgi ietekmēt attiecīgo paredzēto darbību mērķu sasniegšanu.
+(7) Ietekmes uz vidi novērtējumu nepiemēro paredzētajām darbībām, kuru vienīgais mērķis saskaņā ar Aizsardzības ministrijas atzinumu ir valsts aizsardzība vai nacionālās drošības interešu aizsardzība un kuru īstenošanu var nelabvēlīgi ietekmēt piemērojamais novērtējums. Kompetentā institūcija šādām darbībām 15 dienu laikā izsniedz tehniskos noteikumus, nosakot minimālās vides aizsardzības prasības, lai novērstu cilvēka dzīvības vai veselības apdraudējumu.
 (8) Militāro poligonu infrastruktūras izbūvei nepiemēro ietekmes sākotnējo izvērtējumu un ietekmes uz vidi novērtējumu, izņemot Eiropas nozīmes aizsargājamās dabas teritorijas (Natura 2000).
