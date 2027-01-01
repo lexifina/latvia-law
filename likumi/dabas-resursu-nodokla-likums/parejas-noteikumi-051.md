@@ -1,0 +1,1 @@
+51. Atbrīvojumu no nodokļa samaksas par depozīta ierīcēm saskaņā ar šā likuma 9.² pantu piemēro no 2027. gada 1. aprīļa. Nodokļa maksātājam, kurš ir noslēdzis ar depozīta ierīču sistēmas operatoru līgumu par dalību depozīta ierīču sistēmā, pārtrauc piemērot atbrīvojumu no nodokļa samaksas par depozīta ierīcēm ar 2027. gada 31. martu atbilstoši šā likuma 9. pantam.

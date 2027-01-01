@@ -1,7 +1,5 @@
-19.³ pants. Nodokļa aprēķināšana par nepārstrādātu koksni
-(1) Nodokli par nepārstrādātu koksni nodokļa maksātājs aprēķina atbilstoši šā likuma 1. pielikumā noteiktajai nodokļa likmei par nepārstrādātu un ārpus Eiropas Savienības un Eiropas Ekonomikas zonas teritorijas realizētu koksni.
-(2) Lai pamatotu nodokļa aprēķinu, nodokļa maksātājs nodrošina ārpus Eiropas Savienības un Eiropas Ekonomikas zonas teritorijas realizētās nepārstrādātas koksnes apjoma uzskaiti.
-(3) Nepārstrādātas koksnes tilpuma vienību pamato ar uzskaites dokumentiem.
-(4) Ministru kabinets nosaka:
-1) nepārstrādātas koksnes tilpumu apliecinošus uzskaites dokumentus un tajos iekļaujamo informāciju;
-2) nepārstrādātas koksnes tilpuma noteikšanas metodes.
+19.³ pants. Nodokļa aprēķināšana par neapstrādātu koksni
+(1) Nodokļa likme par neapstrādātu un ārpus Eiropas Savienības un Eiropas Ekonomikas zonas teritorijas realizētu koksni ir 5 euro par kubikmetru.
+(2) Lai pamatotu nodokļa aprēķinu, nodokļa maksātājs nodrošina ārpus Eiropas Savienības un Eiropas Ekonomikas zonas teritorijas realizētās neapstrādātas koksnes apjoma uzskaiti.
+(3) Neapstrādātas koksnes tilpuma vienību pamato ar uzskaites dokumentiem atbilstoši normatīvajiem aktiem par koku un apaļo kokmateriālu uzskaiti.
+(4) (Izslēgta ar 17.12.2026. likumu)

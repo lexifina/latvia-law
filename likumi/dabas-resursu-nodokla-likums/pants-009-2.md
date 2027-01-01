@@ -1,4 +1,4 @@
-9.² pants. Atbrīvojums no nodokļa samaksas par depozīta elektroniskajām smēķēšanas ierīcēm
+9.² pants. Atbrīvojums no nodokļa samaksas par depozīta ierīcēm
 (1) Nodokļa maksātājs, kas laiž tirgū elektroniskās smēķēšanas ierīces, nemaksā nodokli par šīm ierīcēm, ja ir noslēdzis līgumu par dalību depozīta ierīču sistēmā ar depozīta ierīču sistēmas operatoru, kurš ir noslēdzis līgumu ar Klimata un enerģētikas ministrijas padotībā esošu iestādi par depozīta ierīču sistēmas darbības nodrošināšanu.
 (2) Klimata un enerģētikas ministrijas padotībā esoša iestāde līdz ceturksnim sekojošā mēneša 20. datumam informē Valsts ieņēmumu dienestu par:
 1) noslēgto līgumu par depozīta ierīču sistēmas darbības nodrošināšanu ar depozīta ierīču sistēmas operatoru;

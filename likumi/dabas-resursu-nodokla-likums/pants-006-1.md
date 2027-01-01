@@ -1,7 +1,7 @@
 6.¹ pants. Ražotāja paplašinātās atbildības sistēmas piemērošana
-(1) Ražotāja paplašinātās atbildības sistēmu atbilstoši šim pantam un šā likuma 7., 8., 9., 9.¹ pantam un II¹ nodaļai neatkarīgi no izmantotās tirdzniecības metodes, kā arī neatkarīgi no noslēgtā distances līguma piemēro:
+(1) Nosakot un piemērojot ražotāja paplašinātās atbildības sistēmu, ņem vērā iespēju to tehniski un ekonomiski īstenot, kā arī vispārējo ietekmi uz vidi, cilvēku veselību un sabiedrību un vienlaikus tiek ievērota nepieciešamība nodrošināt atbilstošu Eiropas Savienības iekšējā tirgus darbību. Ražotāja paplašinātās atbildības sistēmu atbilstoši šim pantam un šā likuma 7., 8., 9. un 9.¹ pantam un II¹ nodaļai neatkarīgi no izmantotās tirdzniecības metodes, kā arī neatkarīgi no noslēgtā distances līguma piemēro:
 1) transportlīdzekļiem, uz kuriem attiecas Nolietotu transportlīdzekļu apsaimniekošanas likuma 3. panta pirmā daļa;
-2) iepakojumam, izņemot depozīta iepakojumu, vai vienreiz lietojamiem galda traukiem un piederumiem, izņemot vienreiz lietojamas plastmasu saturošas glāzes un to vāciņus;
+2) iepakojumam, izņemot depozīta iepakojumu, vai vienreiz lietojamiem galda traukiem un piederumiem;
 3) videi kaitīgām precēm;
 4) tekstilizstrādājumiem.
 (2) Ražotāja paplašinātās atbildības sistēmu depozīta iepakojumam piemēro atbilstoši šā likuma 8.¹ pantam, Iepakojuma likumam un normatīvajiem aktiem par depozīta sistēmas darbību.
