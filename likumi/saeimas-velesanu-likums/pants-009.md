@@ -1,6 +1,6 @@
 9. pants. (1) Kandidātu sarakstu var iesniegt:
-1) likumā noteiktajā kārtībā reģistrēta politiskā partija, kura dibināta ne vēlāk kā vienu gadu pirms Saeimas vēlēšanām un kurā ir ne mazāk kā 500 biedru;
-2) likumā noteiktajā kārtībā reģistrēta politisko partiju apvienība, ja visas politisko partiju apvienībā ietilpstošās politiskās partijas dibinātas ne vēlāk kā vienu gadu pirms Saeimas vēlēšanām un ja politisko partiju apvienībā kopā ir ne mazāk kā 500 biedru.
+1) likumā noteiktajā kārtībā reģistrēta politiskā partija, kura dibināta ne vēlāk kā vienu gadu pirms Saeimas vēlēšanām un kurā ir ne mazāk kā 1000 biedru;
+2) likumā noteiktajā kārtībā reģistrēta politisko partiju apvienība, ja visas politisko partiju apvienībā ietilpstošās politiskās partijas dibinātas ne vēlāk kā vienu gadu pirms Saeimas vēlēšanām un ja politisko partiju apvienībā kopā ir ne mazāk kā 1500 biedru.
 (1¹) Politiskās partijas un politisko partiju apvienības biedru skaitu nosaka saskaņā ar partiju reģistra iestādei iesniegto jaunāko partijas biedru reģistru, kas partiju reģistra iestādei iesniegts iepriekšējo 12 mēnešu laikā pirms kandidātu saraksta iesniegšanas dienas. Šajā daļā minētās ziņas Centrālā vēlēšanu komisija iegūst no partiju reģistra iestādes.
 (2) Kandidātu saraksti iesniedzami Centrālajai vēlēšanu komisijai tās noteiktajā laikā un kārtībā. Kandidātu sarakstu iesniedz persona, kuru tam pilnvarojusi attiecīgās politiskās partijas vai politisko partiju apvienības valde.
 (3) Kandidātu sarakstus var iesniegt, sākot ar simt piekto dienu pirms vēlēšanu dienas. Pēdējā kandidātu sarakstu iesniegšanas diena ir deviņdesmitā diena pirms vēlēšanu dienas.
