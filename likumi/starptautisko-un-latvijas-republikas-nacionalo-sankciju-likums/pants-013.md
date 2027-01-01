@@ -10,7 +10,7 @@
 5) (izslēgts ar 08.12.2023. likumu).
 (4¹) (Izslēgta ar 08.12.2023. likumu)
 (4²) Valsts ieņēmumu dienests uzrauga starptautiskajās un nacionālajās sankcijās noteikto ierobežojumu izpildi attiecībā uz tādām personām, kuras tas uzrauga saskaņā ar Noziedzīgi iegūtu līdzekļu legalizācijas un terorisma un proliferācijas finansēšanas novēršanas likumu.
-(4³) Patērētāju tiesību aizsardzības centrs uzrauga, kā personas, kuras nodarbojas ar patērētāju kreditēšanu un kurām Patērētāju tiesību aizsardzības centrs izsniedz speciālo atļauju (licenci) kreditēšanas pakalpojumu sniegšanai, un personas, kuras nodarbojas ar parāda atgūšanas pakalpojumu sniegšanu un kurām Patērētāju tiesību aizsardzības centrs izsniedz speciālo atļauju (licenci) parāda atgūšanas pakalpojumu sniegšanai, izpilda starptautiskajās un nacionālajās sankcijās noteiktos ierobežojumus.
+(4³) Patērētāju tiesību aizsardzības centrs uzrauga, kā personas, kuras nodarbojas ar parāda atgūšanas pakalpojumu sniegšanu un kurām Patērētāju tiesību aizsardzības centrs izsniedz speciālo atļauju (licenci) parāda atgūšanas pakalpojumu sniegšanai, izpilda starptautiskajās un nacionālajās sankcijās noteiktos ierobežojumus.
 (4⁴) Latvijas Zvērinātu advokātu padome:
 1) uzrauga starptautiskajās un nacionālajās sankcijās noteikto ierobežojumu izpildi zvērinātu advokātu darbā;
 2) izstrādā kārtību, kurā ir noteikts pasākumu kopums, kas zvērinātam advokātam jāveic šā likuma prasību izpildes nodrošināšanai.
