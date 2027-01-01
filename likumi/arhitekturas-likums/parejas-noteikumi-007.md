@@ -1,0 +1,1 @@
+7. Ministru kabinets līdz 2027. gada 28. februārim izstrādā un iesniedz Saeimai nepieciešamos grozījumus Būvniecības likumā, lai saskaņotu tā regulējumu ar šā likuma noteikumiem un noteiktu sertificēta ainavu arhitekta kā būvspeciālista statusu atbilstoši savai kompetencei.

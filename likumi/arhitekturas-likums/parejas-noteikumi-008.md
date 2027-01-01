@@ -1,0 +1,1 @@
+8. Ministru kabinets līdz 2027. gada 28. februārim izstrādā un iesniedz Saeimai nepieciešamos grozījumus likumā "Par reglamentētajām profesijām un profesionālās kvalifikācijas atzīšanu", lai noteiktu prasības attiecībā uz ainavu arhitekta izglītību un profesionālo kvalifikāciju.

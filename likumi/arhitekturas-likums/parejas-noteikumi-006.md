@@ -1,0 +1,3 @@
+6. Persona var līdz 2030. gada 31. augustam vērsties ar iesniegumu biedrībā "Latvijas Ainavu arhitektu asociācija", lai bez sertifikācijas pārbaudījuma kārtošanas iegūtu pirmo ainavu arhitekta prakses sertifikātu, ja tā atbilst visiem šādiem kritērijiem:
+1) līdz šā likuma spēkā stāšanās dienai ir ieguvusi ainavu arhitekta profesionālo kvalifikāciju;
+2) ir veikusi dokumentāri apliecinātu ainavu arhitekta profesionālo darbību saistībā ar būvprojektu izstrādi vairāk nekā trīs gadus pēdējo piecu gadu laikā no iesnieguma iesniegšanas dienas, vai arī biedrība "Latvijas Ainavu arhitektu asociācija" līdz šā likuma spēkā stāšanās dienai ir novērtējusi un apliecinājusi ainavu arhitekta profesionālo darbību un kompetenci saistībā ar būvprojektu izstrādi.

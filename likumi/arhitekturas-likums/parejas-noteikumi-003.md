@@ -1,0 +1,1 @@
+3. Apstrīdēšanas iesniegumus, kuri līdz šā likuma spēkā stāšanās dienai iesniegti par arhitekta prakses sertifikāta piešķiršanu, anulēšanu vai darbības apturēšanu vai arī par brīdinājuma vai brīdinājuma ar pienākumu veikt kompetences pārbaudi izteikšanu, bet attiecībā uz kuriem nav pieņemts lēmums, izskata un lēmumu pieņem Ekonomikas ministrija.
