@@ -3,7 +3,7 @@
 (2) Komisija ir ārpustiesas strīdu risinātāja saskaņā ar Patērētāju ārpustiesas strīdu risinātāju likumu.
 (3) Komisijas priekšsēdētājs un locekļi ir neatkarīgi un objektīvi strīda izskatīšanā un lēmumu pieņemšanā un nav pakļauti rīkojumiem vai citādai ietekmei.
 (4) Komisija, risinot strīdus, piemēro šajā likumā noteikto kārtību.
-(4¹) Komisija izskata strīdu, ja Patērētāju tiesību aizsardzības centra sniegtā palīdzība strīda risināšanā nav nodrošinājusi rezultātu un attiecīgajā jomā ir iespējams sasaukt Komisiju strīda risināšanai.
+(4¹) Komisija izskata strīdu, ja Patērētāju tiesību aizsardzības centra vai Latvijas Bankas sniegtā palīdzība strīda risināšanā nav nodrošinājusi rezultātu un attiecīgajā jomā ir iespējams sasaukt Komisiju strīda risināšanai.
 (5) Komisija neizskata strīdu, ja:
 1) patērētājs nav vērsies pie pārdevēja vai pakalpojuma sniedzēja, lai strīdu atrisinātu pārrunu ceļā;
 2) strīds ir nenozīmīgs vai sīkumains;

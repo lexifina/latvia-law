@@ -3,4 +3,4 @@
 (2) Atlikto maksājumu pakalpojuma sniedzēju reģistru uztur Latvijas Banka.
 (3) Latvijas Banka nosaka prasības atlikto maksājumu pakalpojuma sniedzējiem, kā arī kārtību, kādā atlikto maksājumu pakalpojuma sniedzēji tiek reģistrēti Atlikto maksājumu pakalpojuma sniedzēju reģistrā un izslēgti no tā vai reģistrācija tiek pārtraukta uz laiku, minētajā reģistrā iekļaujamo ziņu apjomu un to aktualizēšanas kārtību, atlikto maksājumu pakalpojuma sniedzēju darbības uzraudzības kārtību, to reģistrēšanai un darbības uzraudzībai iesniedzamo informāciju, tās saturu, apjomu, sniegšanas termiņus, kārtību un formu.
 (4) Atlikto maksājumu pakalpojuma sniedzējs par reģistrācijai iesniegto dokumentu un informācijas izskatīšanu maksā Latvijas Bankai 1500 euro.
-(5) (Daļa stājas spēkā 01.01.2027. un iekļauta likuma redakcijā uz 01.01.2027. Sk. pārejas noteikumu 54. punktu)
+(5) Atlikto maksājumu pakalpojuma sniedzējs maksā Latvijas Bankai 5000 euro gadā un papildus līdz 0,033 procentiem (ieskaitot) no tā vidējās patērētājiem izsniegto kredītu kredītportfeļa apjoma vērtības katrā kalendāra gada ceturksnī, bet kopējā tā maksa Latvijas Bankai nepārsniedz 100 000 euro gadā.
