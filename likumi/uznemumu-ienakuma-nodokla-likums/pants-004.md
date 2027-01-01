@@ -42,12 +42,16 @@ k) hibrīdneatbilstības rezultātu saskaņā ar šā likuma 7.¹ pantu.
 (16) Iekšzemes uzņēmumam, kuram Valsts ieņēmumu dienests piešķīris tonnāžas nodokļa maksātāja statusu, ar nodokli apliekamo bāzi veido divas daļas:
 1) šā panta otrajā daļā noteiktie objekti, kuriem piemēro šā likuma 3. pantā noteikto nodokļa likmi, piemērojot šā panta devītajā daļā noteikto koeficientu;
 2) ar tonnāžas nodokli apliekamā bāze, kurai piemēro šā panta divdesmit pirmajā daļā noteikto koeficientu.
-(17) Ja tonnāžas nodokļa maksātājs papildus šā likuma 1. panta divpadsmitajā daļā minētajai darbībai veic arī citus darījumus, tas veic dalītu ieņēmumu un izdevumu uzskaiti attiecībā uz šiem darījumiem un par tiem maksā uzņēmumu ienākuma nodokli vispārējā kārtībā.
+(17) Par ienākumiem, kurus tonnāžas nodokļa maksātājs guvis no darbībām, uz kurām neattiecas tonnāžas nodoklis, ar nodokli apliekamo bāzi nosaka un nodokli maksā vispārējā kārtībā. Tonnāžas nodokļa maksātājs veic dalītu ieņēmumu un izdevumu uzskaiti attiecībā uz visiem darījumiem, kuri veikti, sākot ar dienu, kad nodokļa maksātājs ieguvis tonnāžas nodokļa maksātāja statusu, nodalot ar dažādām darbībām (jūras transporta darbības un citas saimnieciskās darbības, jūras transporta pamatdarbības un jūras transporta papilddarbības) saistītās izmaksas un ieņēmumus.
+(17¹) Tonnāžas nodokļa maksātājam nepiešķir citu komercdarbības atbalstu jūras transporta pamatdarbībai un jūras transporta papilddarbībai.
 (18) Ja ar nodokļa maksātāju saistītai personai, kura izmanto nodokļu atlaides saskaņā ar likumu "Par nodokļu piemērošanu brīvostās un speciālajās ekonomiskajās zonās", tiek izdarīti maksājumi, kas minēti šā likuma 5. panta pirmās daļas 1. un 2. punktā, nodoklis tiek ieturēts kā no nerezidenta, piemērojot minētajos punktos noteiktās likmes.
-(19) Ar tonnāžas nodokli apliekamo bāzi aprēķina, summējot aprēķinātos ar tonnāžas nodokli apliekamos objektus par katru kuģi, kurš izmantots starptautiskajos pārvadājumos un ar to saistītās darbībās.
-(20) Ar tonnāžas nodokli apliekamo objektu par katru kuģi, kurš izmantots starptautiskajos pārvadājumos un ar to saistītās darbībās, aprēķina euro, reizinot kuģa neto tonnāžu (tilpību, kas izteikta tilpības vienībās) ar koeficientu (katru atsevišķo tonnāžas daļu reizina ar attiecīgajai daļai noteikto koeficientu, iegūtos rezultātus saskaita un summu reizina ar to taksācijas periodā ietilpstošo kalendāra dienu skaitu, kurās minētais kuģis bijis ekspluatācijā).
+(19) Tonnāžas nodokli piemēro tikai tām jūras transporta darbībām, ko veic ar katru attiecināmo jūras transporta kuģi atsevišķi, ievērojot šādus ierobežojumus:
+1) tonnāžas nodokli piemēro ienākumiem no jūras transporta pamatdarbības pilnā apmērā;
+2) tonnāžas nodokli piemēro ienākumiem no jūras transporta papilddarbības, ja tā kopumā nepārsniedz 50 procentus no ienākumiem, kas gūti no jūras transporta pamatdarbības;
+3) tonnāžas nodokli attiecībā uz bagarkuģiem un velkoņiem piemēro tikai ienākumiem, kas gūti no attiecināmajām bagarēšanas un vilkšanas darbībām.
+(20) Ar tonnāžas nodokli apliekamo objektu par katru attiecināmo jūras transporta kuģi aprēķina euro, reizinot kuģa neto tonnāžu (tilpību, kas izteikta tilpības vienībās) ar koeficientu (katru atsevišķo tonnāžas daļu reizina ar attiecīgajai daļai noteikto koeficientu, iegūtos rezultātus saskaita un summu reizina ar taksācijas periodā ietilpstošo kalendāra dienu skaitu).
 (21) Koeficients (izteikts euro uz tilpības vienību) piemērojams šādā apmērā:
-1) 0,0022 - tonnāžai līdz 1000 tilpības vienībām;
-2) 0,0019 - tonnāžai no 1001 līdz 10 000 tilpības vienībām par tonnāžu, kas pārsniedz 1000 tilpības vienības;
-3) 0,0016 - tonnāžai no 10 001 līdz 25 000 tilpības vienībām par tonnāžu, kas pārsniedz 10 000 tilpības vienības;
-4) 0,0007 - tonnāžai virs 25 000 tilpības vienībām par tonnāžu, kas pārsniedz 25 000 tilpības vienības.
+1) 0,005 - tonnāžai līdz 1000 tilpības vienībām;
+2) 0,004 - tonnāžai no 1001 līdz 10 000 tilpības vienībām;
+3) 0,0022 - tonnāžai no 10 001 līdz 25 000 tilpības vienībām;
+4) 0,001 - tonnāžai virs 25 000 tilpības vienībām.
