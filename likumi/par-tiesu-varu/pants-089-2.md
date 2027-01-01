@@ -12,5 +12,5 @@
 1) Augstākās tiesas plēnuma ievēlēts tiesnesis;
 2) seši Tiesnešu konferences ievēlēti tiesneši.
 (3) Tiesnešu konference četrus Tieslietu padomes locekļus ievēlē no rajonu (pilsētu) tiesu tiesnešu vidus un divus - no apgabaltiesu tiesnešu vidus.
-(4) Tieslietu padomes darbā ar padomdevēja tiesībām var piedalīties tiesībsargs un Tiesu administrācijas direktors vai šo personu pilnvaroti pārstāvji, Latvijas Zinātņu akadēmijas apstiprinātu tiesībzinātņu ekspertu deleģēts pārstāvis, kā arī tiesnešu biedrību pārstāvji.
+(4) Tieslietu padomes atklātajās sēdēs ar padomdevēja tiesībām var piedalīties tiesībsargs, Tiesu administrācijas direktors un Tieslietu akadēmijas direktors vai šo personu pilnvaroti pārstāvji, Latvijas tiesneši starptautiskās un pārnacionālās tiesās, kā arī tiesnešu un prokuroru biedrību pārstāvji. Par šo personu dalību slēgtajās sēdēs lemj Tieslietu padome.
 (5) Šā panta pirmajā daļā minētais pastāvīgais loceklis (amatpersona) dalībai Tieslietu padomes sēdē var pilnvarot citu personu.

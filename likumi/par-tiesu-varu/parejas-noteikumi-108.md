@@ -1,0 +1,1 @@
+108. Tiesu administrācija pēc tiesas priekšsēdētāja priekšlikuma un ar tiesneša palīga rakstveida piekrišanu pārceļ tiesneša palīgu, kas atbilst šā likuma 98.⁵ panta prasībām, tiesas jurista amatā, pamatojoties uz tiesneša palīga profesionālās darbības novērtējumu.

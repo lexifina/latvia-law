@@ -1,0 +1,1 @@
+109. Grozījums par šā likuma 99. panta izslēgšanu stājas spēkā 2032. gada 1. janvārī. Tiesneša palīgiem, kas 2031. gada 31. decembrī neatbilst šā likuma 98.⁵ panta prasībām, tiek piedāvātas citas darbinieku amata vakances, ja tādas tiesā ir, vai ar viņiem tiek izbeigtas darba tiesiskās attiecības.
