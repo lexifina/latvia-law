@@ -6,21 +6,24 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Latvia only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2027-01-01 05:14 UTC, EU Publications Office (Latvia's measures transposing EU directives): 2 addresses read; 0 added, 0 changed, 0 removed; no change; 21 not published, 0 of them with no reason. Flags: `publish-lag`.
+**Last check:** 2027-01-02 05:10 UTC, EU Publications Office (Latvia's measures transposing EU directives): 1 addresses read; 0 added, 0 changed, 0 removed; no change; 21 not published, 0 of them with no reason. Flags: `publish-lag`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [likumi.lv (Latvijas Vēstnesis): consolidated laws](https://likumi.lv/ta/veids/saeima/likumi) | `likumi/`, `satversme/` | daily | 2027-01-01 05:12 UTC | changes found | watched: likumi.lv has no open data, API or ELI list, and robots.txt closes its RSS feeds; lists only, no texts. This repository read the texts on likumi.lv (earlier through Internet Archive captures, see REPRODUCE.md) |
-| [data.gov.lv: the Saeima's sittings (votes, agendas, debates)](https://data.gov.lv/dati/lv/dataset/saeimas-sedes) | `saeima/` | daily | 2027-01-01 05:12 UTC | changes found, flagged | watched: parliamentary records, not law text; CC0 |
-| [EU Publications Office (Latvia's measures transposing EU directives)](https://publications.europa.eu/webapi/rdf/sparql) | `eu-nim/` | daily | 2027-01-01 05:14 UTC | no change | watched: records of the measures only; their texts are on likumi.lv |
+| [likumi.lv (Latvijas Vēstnesis): consolidated laws](https://likumi.lv/ta/veids/saeima/likumi) | `likumi/`, `satversme/` | daily | 2027-01-02 05:10 UTC | changes found | watched: likumi.lv has no open data, API or ELI list, and robots.txt closes its RSS feeds; lists only, no texts. This repository read the texts on likumi.lv (earlier through Internet Archive captures, see REPRODUCE.md) |
+| [data.gov.lv: the Saeima's sittings (votes, agendas, debates)](https://data.gov.lv/dati/lv/dataset/saeimas-sedes) | `saeima/` | daily | 2027-01-02 05:10 UTC | changes found, flagged | watched: parliamentary records, not law text; CC0 |
+| [EU Publications Office (Latvia's measures transposing EU directives)](https://publications.europa.eu/webapi/rdf/sparql) | `eu-nim/` | daily | 2027-01-02 05:10 UTC | no change | watched: records of the measures only; their texts are on likumi.lv |
 | [Latvijas Vēstnesis, the official gazette (normative acts 1993-1998)](https://www.vestnesis.lv) | `vestnesis/` | — | — | — | closed source: the normative acts published 1993-1998, a finished set: past issues do not change; new laws' publication is followed through likumi.lv (same publisher) |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 05:10](checks/2027-01.md#lv-eu-nim-20270102t051043z) | eu-nim | 1 | 0 | 0 | 0 | 21 (0) | no change `publish-lag` | — |
+| [2027-01-02 05:10](checks/2027-01.md#lv-saeima-data-20270102t051036z) | saeima-data | 1 | 0 | 0 | 0 | 1 (1) | changes found, flagged `unexplained-gap` | — |
+| [2027-01-02 05:01](checks/2027-01.md#lv-likumi-20270102t050135z) | likumi | 316 | 0 | 0 | 0 | 11 (0) | changes found `verify-differ` `audit-disagrees` | [11](https://github.com/lexifina/latvia-law/compare/610fcca12166...dde95f8ebf3e) |
 | [2027-01-01 05:12](checks/2027-01.md#lv-eu-nim-20270101t051219z) | eu-nim | 2 | 0 | 0 | 0 | 21 (0) | no change `publish-lag` | — |
 | [2027-01-01 05:12](checks/2027-01.md#lv-saeima-data-20270101t051212z) | saeima-data | 1 | 0 | 0 | 0 | 1 (1) | changes found, flagged `unexplained-gap` | — |
 | [2027-01-01 05:01](checks/2027-01.md#lv-likumi-20270101t050134z) | likumi | 353 | 0 | 2 | 3 | 11 (0) | changes found `verify-differ` | [30](https://github.com/lexifina/latvia-law/compare/d37cd01604af...9dcfc73760bb) |
@@ -96,7 +99,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-12-04 05:01](checks/2026-12.md#lv-likumi-20261204t050139z) | likumi | 303 | 0 | 0 | 0 | 10 (0) | no change | — |
 | [2026-12-03 05:11](checks/2026-12.md#lv-eu-nim-20261203t051114z) | eu-nim | 1 | 0 | 0 | 0 | 6 (0) | no change `publish-lag` | — |
 | [2026-12-03 05:11](checks/2026-12.md#lv-saeima-data-20261203t051108z) | saeima-data | 1 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-12-03 05:01](checks/2026-12.md#lv-likumi-20261203t050140z) | likumi | 306 | 0 | 0 | 0 | 10 (0) | changes found `audit-disagrees` | [3](https://github.com/lexifina/latvia-law/compare/47f1d61fd577...302b1a373bbf) |
 
 ## Check it yourself
 
